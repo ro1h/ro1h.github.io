@@ -162,6 +162,12 @@
       "page": "tools/#voicebox"
     },
     {
+      "id": "f05_atriangula",
+      "group": "TOOLS",
+      "title": "triangula",
+      "page": "tools/#triangula"
+    },
+    {
       "id": "f05_aspritefusion_pixel_snapper",
       "group": "TOOLS",
       "title": "spritefusion-pixel-snapper",
@@ -238,6 +244,12 @@
       "group": "TOOLS",
       "title": "floorplan",
       "page": "tools/#floorplan"
+    },
+    {
+      "id": "f05_adesign_dna",
+      "group": "TOOLS",
+      "title": "design-dna",
+      "page": "tools/#design-dna"
     },
     {
       "id": "f05_acleanyourtv_app",
