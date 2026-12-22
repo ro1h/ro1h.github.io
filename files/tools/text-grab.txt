@@ -1,0 +1,16 @@
+Text-Grab: quick guide
+
+What it does: It captures text from images videos and parts of apps using OCR
+
+Try these first:
+1. processing: All OCR runs on your device no internet or cloud needed.
+2. Multiple modes: Use full screen grab mode or grab frame for different tasks.
+3. Edit text: Refine OCR results in plain text markdown or code mode.
+
+Good for: extract text (from screenshots), copy notes (from images), ocr files (without printing)
+
+Get it free: https://github.com/TheJoeFin/Text-Grab
+Website: https://textgrab.net/
+License: MIT. Checked on 2026-12-22. Read the instructions before you install anything.
+
+Free from @rownarchive

@@ -162,16 +162,34 @@
       "page": "tools/#voicebox"
     },
     {
+      "id": "f05_atrip",
+      "group": "TOOLS",
+      "title": "trip",
+      "page": "tools/#trip"
+    },
+    {
       "id": "f05_atriangula",
       "group": "TOOLS",
       "title": "triangula",
       "page": "tools/#triangula"
     },
     {
+      "id": "f05_atext_grab",
+      "group": "TOOLS",
+      "title": "Text-Grab",
+      "page": "tools/#text-grab"
+    },
+    {
       "id": "f05_aspritefusion_pixel_snapper",
       "group": "TOOLS",
       "title": "spritefusion-pixel-snapper",
       "page": "tools/#spritefusion-pixel-snapper"
+    },
+    {
+      "id": "f05_asprite_gen",
+      "group": "TOOLS",
+      "title": "sprite-gen",
+      "page": "tools/#sprite-gen"
     },
     {
       "id": "f05_asill",
@@ -214,6 +232,12 @@
       "group": "TOOLS",
       "title": "meetily",
       "page": "tools/#meetily"
+    },
+    {
+      "id": "f05_akensaku",
+      "group": "TOOLS",
+      "title": "kensaku",
+      "page": "tools/#kensaku"
     },
     {
       "id": "f05_ajadeai",
