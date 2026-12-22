@@ -1,0 +1,16 @@
+img2css: quick guide
+
+What it does: It turns an image into CSS using only box-shadows.
+
+Try these first:
+1. Two outputs: It provides two ways to use the converted image.
+2. Large files: It can create very large CSS files for detailed images.
+3. Base64 embed: It embeds images directly into CSS with base64.
+
+Good for: css only (no image files needed), fast load (no image download time), css art (without image files)
+
+Get it free: https://github.com/javierbyte/img2css
+Website: https://javier.xyz/img2css
+License: BSD-3-Clause. Checked on 2026-12-22. Read the instructions before you install anything.
+
+Free from @rownarchive

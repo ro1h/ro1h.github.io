@@ -216,6 +216,12 @@
       "page": "tools/#jadeai"
     },
     {
+      "id": "f05_aimg2css",
+      "group": "TOOLS",
+      "title": "img2css",
+      "page": "tools/#img2css"
+    },
+    {
       "id": "f05_agpa",
       "group": "TOOLS",
       "title": "GPA",
