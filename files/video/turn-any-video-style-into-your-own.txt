@@ -1,0 +1,11 @@
+Turn any video style into your own
+
+1. Measure the clip: length, cuts, fast camera moves, sound hits.
+2. Write a recipe: one line per moment, with the time and what happens.
+3. Swap in your own subject. Never reuse the original footage, logo or text.
+4. Build it in Remotion, which makes video from React code.
+5. Compare the times of your version with the original.
+
+Remotion is free for individuals and companies of up to 3 people: https://www.remotion.dev
+
+Free from @rownarchive

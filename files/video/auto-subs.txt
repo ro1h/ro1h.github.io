@@ -1,0 +1,16 @@
+auto-subs: quick guide
+
+What it does: It turns audio or video into accurate, timestamped subtitles
+
+Try these first:
+1. No Cloud: Processes everything locally without sending data to the cloud.
+2. Speaker Labels: Automatically detects and labels different speakers in your audio.
+3. Multiple Models: Chooses from several AI models for speed or maximum accuracy.
+
+Good for: edit videos (add subtitles quickly), content (save time on editing), share videos (make them accessible)
+
+Get it free: https://github.com/tmoroney/auto-subs
+Website: https://tom-moroney.com/auto-subs/
+License: MIT. Checked on 2026-12-22. Read the instructions before you install anything.
+
+Free from @rownarchive

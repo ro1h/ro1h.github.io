@@ -1,0 +1,32 @@
+Copy-paste prompt (works in Claude, ChatGPT and other assistants that can see images)
+
+Attach your screenshot, then paste everything below the line.
+
+---
+
+Rebuild the attached screenshot as one responsive HTML file. I own this design or have permission to rebuild it.
+
+FIRST, list briefly what you see: image size, sections top to bottom, grid, fonts (closest system font), colours as hex, components, and any text you cannot read.
+
+THEN BUILD
+- One file, CSS in a <style> tag, no external requests (no CDN, web fonts or hotlinked images).
+- CSS variables for colours at the top.
+- Semantic HTML: header, nav, main, section, footer, one h1, labels on fields, visible focus.
+- Text word for word as in the screenshot. Unreadable text becomes [unreadable]. Do not guess.
+- Photos become labelled placeholders with the right aspect ratio. Simple shapes become inline SVG.
+- Grid or flexbox, no absolute positioning for layout.
+- Below 720 px columns stack in reading order. No horizontal scrolling at 360 px. Tap targets at least 44 px.
+- Forms must not pretend to send.
+
+END WITH
+1. What you guessed (fonts, colours, mobile layout)
+2. What I still need to add (images, links, form connection)
+3. What you checked and what you could not check
+
+---
+
+Follow-up when it is not close enough (attach a screenshot of the result AND the original):
+
+Compare these two images. Name the five biggest visual differences, largest first, fix them all and give me the complete file again.
+
+Free from @rownarchive

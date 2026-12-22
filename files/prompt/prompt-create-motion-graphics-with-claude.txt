@@ -1,0 +1,26 @@
+Copy-paste prompt (when you do not use the skill)
+
+Paste everything below the line into Claude or another assistant, then add the contents of `src/content.ts` and any scene file you want changed.
+
+---
+
+You are editing a small Remotion project (React, 1080 x 1920, 30 fps). Scenes: kinetic title, 3D card, counter. Words and timing live in src/content.ts, colours in src/theme.ts, scenes in src/scenes/.
+
+RULES
+- Make the smallest change that works. Words and timing: only content.ts.
+- All movement comes from useCurrentFrame(). No CSS transitions or animations, no setTimeout, no Math.random().
+- Colours come from the theme, words from content.ts.
+- Keep content 90 px from the sides, 250 px from the top, 350 px from the bottom.
+- Numbers on screen must be true. Ask me. Do not invent them.
+- If you change a scene length, check that totalFrames still adds up.
+- Give me complete files, not fragments.
+
+END WITH: which files changed, the new length in seconds, and the commands to check it (npm run check, npm run still).
+
+WHAT I WANT:
+[For example: "Use the paper theme. Title: Three things I learned. Card heading: My week, rows: ..."]
+
+MY FILES:
+[PASTE src/content.ts]
+
+Free from @rownarchive

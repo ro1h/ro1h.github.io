@@ -1,0 +1,16 @@
+meetily: quick guide
+
+What it does: It captures and summarizes meetings entirely on your device using local AI models
+
+Try these first:
+1. transcription: Transcribes meetings in real-time without sending audio to the cloud
+2. No cloud: All data stays on your machine with no online backup or syncing
+3. Open source: Free to use and modify with MIT license for full transparency
+
+Good for: private notes (stored locally only), local ai (summarizes meetings), data control (you own your data)
+
+Get it free: https://github.com/Zackriya-Solutions/meetily
+Website: https://meetily.ai
+License: MIT. Checked on 2026-12-22. Read the instructions before you install anything.
+
+Free from @rownarchive

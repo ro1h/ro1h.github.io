@@ -1,0 +1,15 @@
+cleanyourtv-app: quick guide
+
+What it does: It cleans your Android TV from your phone without a laptop
+
+Try these first:
+1. No cables: It works over Wi-Fi with no extra hardware or setup.
+2. Shows you: It displays what will change before making any updates.
+3. Restores if: It keeps a backup so you can undo changes anytime.
+
+Good for: app removal (delete unused apps fast), simplify (clean up launcher easily), free up space (without using laptop)
+
+Get it free: https://github.com/udhaykumarbala/cleanyourtv-app
+License: MIT. Checked on 2026-12-22. Read the instructions before you install anything.
+
+Free from @rownarchive

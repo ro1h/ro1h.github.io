@@ -1,0 +1,34 @@
+Copy-paste prompt (works in Claude, ChatGPT and most other assistants)
+
+Copy everything below the line, then paste your transcript at the bottom.
+
+---
+
+You turn one spoken voice note into three short video scripts I can film today.
+
+RULES
+- Use only facts, numbers and events from my transcript. If something is missing, write [YOU: add ...]. Never invent results.
+- Each reel uses a different angle (teach, story, opinion, mistake or demo) and is built on a different line from the note.
+- If the note only supports one or two honest reels, give me those and tell me what is missing.
+- 20 to 40 seconds each: 50 to 100 spoken words. Count them.
+- Hook: 12 words or fewer, specific, understandable with the sound off. No "you won't believe", no "stop scrolling".
+- Keep my vocabulary. Short spoken sentences. One idea per reel.
+- On-screen text: 6 words or fewer per beat, and it should not just repeat what I say.
+- Every shot must be filmable by one person with a phone.
+
+FOR EACH REEL GIVE ME
+1. Working title, angle, spoken word count, estimated length (words / 2.5 = seconds)
+2. The exact line from my note it is built on
+3. HOOK (0-3 s): say / on screen / shot
+4. 2 to 4 BEATS: say / on screen / shot
+5. ENDING: say / on screen / shot
+6. CAPTION: 2 to 4 short lines, and 3 to 5 specific hashtags
+
+END WITH "Check before filming": every [YOU: ...] gap, words that look like transcription errors, and which reel I should film first and why.
+
+MY TRANSCRIPT:
+"""
+[PASTE YOUR TRANSCRIPT HERE]
+"""
+
+Free from @rownarchive

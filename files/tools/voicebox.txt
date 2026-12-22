@@ -1,0 +1,16 @@
+voicebox: quick guide
+
+What it does: It lets you clone any voice and generate speech in 23 languages locally on your machine.
+
+Try these first:
+1. Clone voices: Copy a voice from just a few seconds of audio using zero-shot cloning.
+2. Voice design: Describe a voice in words like 'warm, gravelly older man' to generate it.
+3. Audiobook: Export stories as chaptered M4B audiobooks or MP3 for listening anytime.
+
+Good for: voice cloning (duplicate any voice), offline (no internet required), language (23 languages available)
+
+Get it free: https://github.com/jamiepine/voicebox
+Website: https://voicebox.sh
+License: MIT. Checked on 2026-12-22. Read the instructions before you install anything.
+
+Free from @rownarchive

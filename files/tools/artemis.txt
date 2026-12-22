@@ -1,0 +1,15 @@
+artemis: quick guide
+
+What it does: It turns natural-language instructions into reliable Android automation.
+
+Try these first:
+1. High Accuracy: Achieves 99%+ success rate on AndroidWorld Benchmark with multi-step tasks.
+2. AI Integration: Works with AI coding assistants like Antigravity, Codex, and Claude Code.
+3. Visual &: Uses element indices with fallbacks for custom interfaces.
+
+Good for: test flows (automate app testing), data entry (fill forms quickly), task chains (link multiple steps)
+
+Get it free: https://github.com/google/artemis
+License: Apache-2.0. Checked on 2026-12-22. Read the instructions before you install anything.
+
+Free from @rownarchive

@@ -1,0 +1,13 @@
+Build your own AI content system in five steps
+
+1. Idea: collect topics, score them, throw out duplicates.
+2. Script: write it, then check every fact against a source.
+3. Render: turn it into video with code.
+4. Check: test every video for frozen frames, cut-off text and sound. Failed? Back to repair, never online.
+5. Publish: upload through the official Instagram API, with a daily limit.
+
+Start with step 4. A machine that posts without checking just makes mistakes faster.
+
+Tools used: Claude Code, Python, a local AI model and FFmpeg.
+
+Free from @rownarchive

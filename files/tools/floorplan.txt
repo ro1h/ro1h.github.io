@@ -1,0 +1,16 @@
+floorplan: quick guide
+
+What it does: It turns your code into a plain-English map you can explore and understand.
+
+Try these first:
+1. Plain English: Every part of your app gets a simple name, not technical jargon.
+2. Connections: It shows how files and web requests connect across your codebase.
+3. Zoomable Views: Start from the whole app and zoom into individual parts or files.
+
+Good for: explain ai (to non-technical users), trace errors (back to plain english), trace steps (through complex flows)
+
+Get it free: https://github.com/haydenschmitty/floorplan
+Website: https://haydenschmitty.github.io/floorplan-demo/
+License: MIT. Checked on 2026-12-22. Read the instructions before you install anything.
+
+Free from @rownarchive

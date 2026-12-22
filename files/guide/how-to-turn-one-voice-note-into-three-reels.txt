@@ -1,0 +1,22 @@
+Transcribe a voice note for free on your own computer, then turn it into three different reel scripts with hooks, beats, on-screen text and captions.
+
+You need:
+- Python 3.10 or newer (only for transcription)
+- About 0.5 GB for the speech model, downloaded once
+- Claude or another AI assistant
+
+Steps:
+1. Install the packages with pip
+2. Run transcribe.py on your voice note
+3. Check the transcript for misheard words
+4. Give it to the skill, or paste it under the prompt
+5. Pick a script and film it
+
+Good to know:
+- Writes scripts, does not film or edit
+- Transcription can mishear names and noisy audio
+- Never invents facts: gaps are marked for you to fill
+
+The files are in the VIDEO collection: voice-note-to-reels-1.0.0.zip
+
+Free from @rownarchive

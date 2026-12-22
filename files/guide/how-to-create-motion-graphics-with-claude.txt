@@ -1,0 +1,22 @@
+A clean vertical Remotion starter with a kinetic title, a 3D card and a rolling counter, plus a Claude skill that edits it for you.
+
+You need:
+- Node.js LTS
+- About 600 MB of disk space
+- Remotion's licence: free for individuals and companies of up to 3 people
+- Claude or another AI assistant
+
+Steps:
+1. Run npm install in the template folder
+2. Run npm run dev to preview
+3. Edit src/content.ts, or ask Claude
+4. Run npm run render for the MP4
+
+Good to know:
+- No sound included
+- Uses system fonts, so the look varies slightly per computer
+- Larger companies need a paid Remotion licence
+
+The files are in the VIDEO collection: motion-with-claude-1.0.0.zip
+
+Free from @rownarchive

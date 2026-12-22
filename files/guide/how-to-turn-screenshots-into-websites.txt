@@ -1,0 +1,21 @@
+A Claude skill that rebuilds a screenshot of your design as one responsive HTML file, with a QA checklist and a real example.
+
+You need:
+- A sharp screenshot of a design you own or may use
+- Claude or another AI assistant that can see images
+
+Steps:
+1. Take a full-width screenshot of your own design
+2. Attach it and ask Claude to rebuild it
+3. Open the HTML file and check phone and desktop width
+4. Send back a comparison and fix the differences
+5. Finish the QA checklist before publishing
+
+Good to know:
+- Builds the page only: no shop, login or working form
+- The mobile layout is Claude's own decision
+- Fonts are approximated, photos become placeholders
+
+The files are in the TOOLS collection: screenshot-to-website-1.0.0.zip
+
+Free from @rownarchive

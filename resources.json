@@ -1,0 +1,273 @@
+{
+  "resources": [
+    {
+      "id": "1",
+      "slug": "voice-note-to-reels",
+      "group": "VIDEO",
+      "title": "Turn One Voice Note Into Three Reels",
+      "type": "Creator toolkit",
+      "category": "Content creation",
+      "version": "1.0.0",
+      "updated": "2026-12-22",
+      "summary": "Transcribe a voice note for free on your own computer, then turn it into three different reel scripts with hooks, beats, on-screen text and captions.",
+      "page": "r/voice-note-to-reels/",
+      "download": "downloads/voice-note-to-reels-1.0.0.zip",
+      "bytes": 207218,
+      "sha256": "22cb952ba6918e18512779ecbb026b52eccac0dc8c5e479f9cfebda5ef22d840"
+    },
+    {
+      "id": "2",
+      "slug": "write-like-you",
+      "group": "PROMPT",
+      "title": "Make AI Write Like You",
+      "type": "Claude skill",
+      "category": "Writing",
+      "version": "1.0.0",
+      "updated": "2026-12-22",
+      "summary": "A Claude skill that builds a voice profile from your own texts, with a quote as evidence for every trait, and then writes in that voice.",
+      "page": "r/write-like-you/",
+      "download": "downloads/write-like-you-1.0.0.zip",
+      "bytes": 228952,
+      "sha256": "e1b7c3bcd49a1d6955544c1958aef970fff0d18483abe4b021282d17ead75d8c"
+    },
+    {
+      "id": "3",
+      "slug": "ai-assistant",
+      "group": "TOOLS",
+      "title": "Build Your Own AI Assistant",
+      "type": "AI agent template",
+      "category": "AI agents",
+      "version": "1.0.0",
+      "updated": "2026-12-22",
+      "summary": "A free local assistant in one readable Python file, with a personality, memory, a to-do list and one folder it can read. Includes a Claude Project version.",
+      "page": "r/ai-assistant/",
+      "download": "downloads/ai-assistant-1.0.0.zip",
+      "bytes": 113759,
+      "sha256": "4b891793a113192d33ab26504e71aa8b29ecc246a7a1a7bad086ef567dc395d1"
+    },
+    {
+      "id": "4",
+      "slug": "motion-with-claude",
+      "group": "VIDEO",
+      "title": "Create Motion Graphics With Claude",
+      "type": "Remotion template",
+      "category": "Motion design",
+      "version": "1.0.0",
+      "updated": "2026-12-22",
+      "summary": "A clean vertical Remotion starter with a kinetic title, a 3D card and a rolling counter, plus a Claude skill that edits it for you.",
+      "page": "r/motion-with-claude/",
+      "download": "downloads/motion-with-claude-1.0.0.zip",
+      "bytes": 284518,
+      "sha256": "429c53f9810e2385911d2702f0a84d0ba03e9770bb41dc2d5603c2b940b71ec2"
+    },
+    {
+      "id": "5",
+      "slug": "screenshot-to-website",
+      "group": "TOOLS",
+      "title": "Turn Screenshots Into Websites",
+      "type": "Claude skill",
+      "category": "Web design",
+      "version": "1.0.0",
+      "updated": "2026-12-22",
+      "summary": "A Claude skill that rebuilds a screenshot of your design as one responsive HTML file, with a QA checklist and a real example.",
+      "page": "r/screenshot-to-website/",
+      "download": "downloads/screenshot-to-website-1.0.0.zip",
+      "bytes": 314875,
+      "sha256": "0326bfcf99f23955cc44d723a9476c70e32dbc9fb07773cf137d831a49cff687"
+    }
+  ],
+  "library": [
+    {
+      "id": "prompt_write-like-you",
+      "group": "PROMPT",
+      "title": "Prompt: Make AI Write Like You",
+      "page": "prompt/#prompt-make-ai-write-like-you"
+    },
+    {
+      "id": "prompt_voice-note-to-reels",
+      "group": "PROMPT",
+      "title": "Prompt: Turn One Voice Note Into Three Reels",
+      "page": "prompt/#prompt-turn-one-voice-note-into-three-reels"
+    },
+    {
+      "id": "prompt_screenshot-to-website",
+      "group": "PROMPT",
+      "title": "Prompt: Turn Screenshots Into Websites",
+      "page": "prompt/#prompt-turn-screenshots-into-websites"
+    },
+    {
+      "id": "prompt_motion-with-claude",
+      "group": "PROMPT",
+      "title": "Prompt: Create Motion Graphics With Claude",
+      "page": "prompt/#prompt-create-motion-graphics-with-claude"
+    },
+    {
+      "id": "guide_write-like-you",
+      "group": "GUIDE",
+      "title": "How to: Make AI Write Like You",
+      "page": "guide/#how-to-make-ai-write-like-you"
+    },
+    {
+      "id": "guide_voice-note-to-reels",
+      "group": "GUIDE",
+      "title": "How to: Turn One Voice Note Into Three Reels",
+      "page": "guide/#how-to-turn-one-voice-note-into-three-reels"
+    },
+    {
+      "id": "guide_screenshot-to-website",
+      "group": "GUIDE",
+      "title": "How to: Turn Screenshots Into Websites",
+      "page": "guide/#how-to-turn-screenshots-into-websites"
+    },
+    {
+      "id": "guide_motion-with-claude",
+      "group": "GUIDE",
+      "title": "How to: Create Motion Graphics With Claude",
+      "page": "guide/#how-to-create-motion-graphics-with-claude"
+    },
+    {
+      "id": "guide_ai-assistant",
+      "group": "GUIDE",
+      "title": "How to: Build Your Own AI Assistant",
+      "page": "guide/#how-to-build-your-own-ai-assistant"
+    },
+    {
+      "id": "f05_p03",
+      "group": "PROMPT",
+      "title": "One idea into 30 video ideas",
+      "page": "prompt/#one-idea-into-30-video-ideas"
+    },
+    {
+      "id": "f05_p02",
+      "group": "VIDEO",
+      "title": "Your first animation with code",
+      "page": "video/#your-first-animation-with-code"
+    },
+    {
+      "id": "f05_p01",
+      "group": "GUIDE",
+      "title": "Build your own AI content system in five steps",
+      "page": "guide/#build-your-own-ai-content-system-in-five-steps"
+    },
+    {
+      "id": "f05_edit_t",
+      "group": "VIDEO",
+      "title": "Turn any video style into your own",
+      "page": "video/#turn-any-video-style-into-your-own"
+    },
+    {
+      "id": "f05_avoicebox",
+      "group": "TOOLS",
+      "title": "voicebox",
+      "page": "tools/#voicebox"
+    },
+    {
+      "id": "f05_aspritefusion_pixel_snapper",
+      "group": "TOOLS",
+      "title": "spritefusion-pixel-snapper",
+      "page": "tools/#spritefusion-pixel-snapper"
+    },
+    {
+      "id": "f05_asill",
+      "group": "TOOLS",
+      "title": "sill",
+      "page": "tools/#sill"
+    },
+    {
+      "id": "f05_asdnext",
+      "group": "TOOLS",
+      "title": "sdnext",
+      "page": "tools/#sdnext"
+    },
+    {
+      "id": "f05_ascroll_craft",
+      "group": "TOOLS",
+      "title": "scroll-craft",
+      "page": "tools/#scroll-craft"
+    },
+    {
+      "id": "f05_aread_aloud",
+      "group": "TOOLS",
+      "title": "read-aloud",
+      "page": "tools/#read-aloud"
+    },
+    {
+      "id": "f05_aparlor",
+      "group": "TOOLS",
+      "title": "parlor",
+      "page": "tools/#parlor"
+    },
+    {
+      "id": "f05_amoss_tts_nano",
+      "group": "TOOLS",
+      "title": "MOSS-TTS-Nano",
+      "page": "tools/#moss-tts-nano"
+    },
+    {
+      "id": "f05_ameetily",
+      "group": "TOOLS",
+      "title": "meetily",
+      "page": "tools/#meetily"
+    },
+    {
+      "id": "f05_ajadeai",
+      "group": "TOOLS",
+      "title": "JadeAI",
+      "page": "tools/#jadeai"
+    },
+    {
+      "id": "f05_agpa",
+      "group": "TOOLS",
+      "title": "GPA",
+      "page": "tools/#gpa"
+    },
+    {
+      "id": "f05_agenoffice",
+      "group": "TOOLS",
+      "title": "genoffice",
+      "page": "tools/#genoffice"
+    },
+    {
+      "id": "f05_afloorplan",
+      "group": "TOOLS",
+      "title": "floorplan",
+      "page": "tools/#floorplan"
+    },
+    {
+      "id": "f05_acleanyourtv_app",
+      "group": "TOOLS",
+      "title": "cleanyourtv-app",
+      "page": "tools/#cleanyourtv-app"
+    },
+    {
+      "id": "f05_acapso",
+      "group": "TOOLS",
+      "title": "Capso",
+      "page": "tools/#capso"
+    },
+    {
+      "id": "f05_aawesome_opus5_5_videos",
+      "group": "VIDEO",
+      "title": "awesome-opus5-5-videos",
+      "page": "video/#awesome-opus5-5-videos"
+    },
+    {
+      "id": "f05_aauto_subs",
+      "group": "VIDEO",
+      "title": "auto-subs",
+      "page": "video/#auto-subs"
+    },
+    {
+      "id": "f05_aartemis",
+      "group": "TOOLS",
+      "title": "artemis",
+      "page": "tools/#artemis"
+    },
+    {
+      "id": "f05_aapp_store_screenshots",
+      "group": "TOOLS",
+      "title": "app-store-screenshots",
+      "page": "tools/#app-store-screenshots"
+    }
+  ]
+}

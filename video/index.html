@@ -1,0 +1,93 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src 'self'; font-src 'self'; style-src 'self' 'unsafe-inline'; script-src 'self'; base-uri 'self'; form-action 'none'">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>VIDEO | ROWN VAULT</title>
+<meta name="description" content="Editing tools, animation code and templates you can start from.">
+<meta name="theme-color" content="#080709">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<meta property="og:type" content="website"><meta property="og:site_name" content="ROWN VAULT"><meta property="og:title" content="VIDEO | ROWN VAULT"><meta property="og:description" content="Editing tools, animation code and templates you can start from."><link rel="canonical" href="https://ro1h.github.io/video/"><meta property="og:url" content="https://ro1h.github.io/video/"><meta property="og:image" content="https://ro1h.github.io/assets/art/og.png"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="../assets/icon.svg" type="image/svg+xml">
+<link rel="preload" href="../assets/fonts/bricolage.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../assets/css/vault.css?v=95f50567">
+<script src="../assets/js/vault.js?v=95f50567" defer></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<canvas id="dust" aria-hidden="true"></canvas>
+<div class="wrap">
+<header class="top"><a class="logo" href="../"><b aria-hidden="true">RA</b>ROWN VAULT</a><a class="mono" href="https://www.instagram.com/rownarchive/" rel="noopener">@rownarchive</a></header>
+<main id="main">
+<a class="back" href="../"><span aria-hidden="true">←</span> All resources</a>
+<div class="coll"><span class="key">VIDEO</span><h1>Video and <em>motion</em></h1><p class="sum">Editing tools, animation code and templates you can start from.</p>
+<div class="act"><a class="btn go" id="go" href="../downloads/rown-video.zip" download><span>Get all</span><span class="mono">ZIP, 479 KB<br>6 items</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12m-5-5 5 5 5-5M4 20h16"/></svg></a>
+<p class="hint">Download not starting inside Instagram? Open the menu at the top right and choose to open this page in your browser. You can also open and copy every text below.</p></div></div>
+<section class="notes" aria-label="Texts"><details class="note" id="your-first-animation-with-code" open><summary><span>Your first animation with code</span><small>Animation starter code</small></summary><div class="text">Your first animation with code
+
+1. Install Node.js: nodejs.org
+2. Run: npx create-video@latest
+3. Put this inside a component:
+
+const frame = useCurrentFrame();
+const pop = spring({frame, fps: 30, config: {damping: 6}});
+const turn = interpolate(pop, [0, 1], [180, 0]);
+
+Use pop as the scale and turn as rotateY on any element.
+
+4. Render it: npx remotion render
+
+Low damping is bouncy, high damping is calm.
+
+Remotion is free for individuals and companies with up to 3 people: <a href="https://www.remotion.dev" rel="noopener">https://www.remotion.dev</a></div><div class="row"><button class="btn" type="button" data-text hidden><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M10 14a4 4 0 0 0 6 .4l3-3a4.2 4.2 0 0 0-6-6l-1.300 1.300M14 10a4 4 0 0 0-6-.4l-3 3a4.200 4.200 0 0 0 6 6l1.300-1.300"/></svg><span aria-live="polite">Copy text</span></button><a class="btn" href="../files/video/your-first-animation-with-code.txt" download><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12m-5-5 5 5 5-5M4 20h16"/></svg>Text file</a></div></details>
+<details class="note" id="turn-any-video-style-into-your-own"><summary><span>Turn any video style into your own</span><small>Five-step workflow</small></summary><div class="text">Turn any video style into your own
+
+1. Measure the clip: length, cuts, fast camera moves, sound hits.
+2. Write a recipe: one line per moment, with the time and what happens.
+3. Swap in your own subject. Never reuse the original footage, logo or text.
+4. Build it in Remotion, which makes video from React code.
+5. Compare the times of your version with the original.
+
+Remotion is free for individuals and companies of up to 3 people: <a href="https://www.remotion.dev" rel="noopener">https://www.remotion.dev</a></div><div class="row"><button class="btn" type="button" data-text hidden><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M10 14a4 4 0 0 0 6 .4l3-3a4.2 4.2 0 0 0-6-6l-1.300 1.300M14 10a4 4 0 0 0-6-.4l-3 3a4.200 4.200 0 0 0 6 6l1.300-1.300"/></svg><span aria-live="polite">Copy text</span></button><a class="btn" href="../files/video/turn-any-video-style-into-your-own.txt" download><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12m-5-5 5 5 5-5M4 20h16"/></svg>Text file</a></div></details>
+<details class="note" id="awesome-opus5-5-videos"><summary><span>awesome-opus5-5-videos</span><small>It turns text prompts into animated videos using AI tools</small></summary><div class="text">awesome-opus5-5-videos: quick guide
+
+What it does: It turns text prompts into animated videos using AI tools
+
+Try these first:
+1. Live Remakes: Watch original videos side by side with live remakes on Skillry.
+2. Ready Prompts: Use 703 ready-made prompts to generate your own animations.
+3. Free Skills: Install 87 free MIT skills in one command to get started.
+
+Good for: explainer (videos easily), create videos (from text ideas), test concepts (visually fast)
+
+Get it free: <a href="https://github.com/yihui-dev/awesome-opus5-5-videos" rel="noopener">https://github.com/yihui-dev/awesome-opus5-5-videos</a>
+Website: <a href="https://skillry.dev/ai-videos/opus-5-5" rel="noopener">https://skillry.dev/ai-videos/opus-5-5</a>
+License: MIT. Checked on 2026-12-22. Read the instructions before you install anything.</div><div class="row"><button class="btn" type="button" data-text hidden><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M10 14a4 4 0 0 0 6 .4l3-3a4.2 4.2 0 0 0-6-6l-1.300 1.300M14 10a4 4 0 0 0-6-.4l-3 3a4.200 4.200 0 0 0 6 6l1.300-1.300"/></svg><span aria-live="polite">Copy text</span></button><a class="btn" href="../files/video/awesome-opus5-5-videos.txt" download><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12m-5-5 5 5 5-5M4 20h16"/></svg>Text file</a></div></details>
+<details class="note" id="auto-subs"><summary><span>auto-subs</span><small>It turns audio or video into accurate, timestamped subtitles</small></summary><div class="text">auto-subs: quick guide
+
+What it does: It turns audio or video into accurate, timestamped subtitles
+
+Try these first:
+1. No Cloud: Processes everything locally without sending data to the cloud.
+2. Speaker Labels: Automatically detects and labels different speakers in your audio.
+3. Multiple Models: Chooses from several AI models for speed or maximum accuracy.
+
+Good for: edit videos (add subtitles quickly), content (save time on editing), share videos (make them accessible)
+
+Get it free: <a href="https://github.com/tmoroney/auto-subs" rel="noopener">https://github.com/tmoroney/auto-subs</a>
+Website: <a href="https://tom-moroney.com/auto-subs/" rel="noopener">https://tom-moroney.com/auto-subs/</a>
+License: MIT. Checked on 2026-12-22. Read the instructions before you install anything.</div><div class="row"><button class="btn" type="button" data-text hidden><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M10 14a4 4 0 0 0 6 .4l3-3a4.2 4.2 0 0 0-6-6l-1.300 1.300M14 10a4 4 0 0 0-6-.4l-3 3a4.200 4.200 0 0 0 6 6l1.300-1.300"/></svg><span aria-live="polite">Copy text</span></button><a class="btn" href="../files/video/auto-subs.txt" download><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12m-5-5 5 5 5-5M4 20h16"/></svg>Text file</a></div></details></section>
+<section class="more"><h2 class="t">Bigger <em>downloads</em></h2><ul class="grid"><li class="cell" data-w="7" data-cat="VIDEO" data-find="turn one voice note into three reels video kit transcribe a voice note for free on your own computer, then turn it into three different reel scripts with hooks, beats, on-screen text and captions. content creation creator toolkit  python script that transcribes audio locally with faster-whisper  claude skill (folder and upload-ready zip)  copy-paste prompt for any ai assistant  worked example: transcript and three finished scripts  english guide">
+<article class="card"><div class="shot"><img src="../assets/img/voice-note-to-reels-1-13d804fb-s.webp" srcset="../assets/img/voice-note-to-reels-1-13d804fb-s.webp 800w, ../assets/img/voice-note-to-reels-1-13d804fb.webp 1200w" sizes="(min-width:1000px) 740px, (min-width:700px) 45vw, 92vw" width="1200" height="835" alt="" loading="lazy" decoding="async"></div>
+<div class="body"><h2><a href="../r/voice-note-to-reels/">Turn One Voice Note Into Three Reels</a></h2><p>Transcribe a voice note for free on your own computer, then turn it into three different reel scripts with hooks, beats, on-screen text and captions.</p><div class="meta mono"><span>Creator toolkit</span><span>v1.0.0</span></div></div>
+<span class="tag"><span class="sr">Collection </span>VIDEO</span></article></li>
+<li class="cell" data-w="5" data-cat="VIDEO" data-find="create motion graphics with claude video motion a clean vertical remotion starter with a kinetic title, a 3d card and a rolling counter, plus a claude skill that edits it for you. motion design remotion template  remotion template, 1080 x 1920 at 30 fps, 3 scenes  three colour themes, all text in one file  claude skill (folder and upload-ready zip)  copy-paste prompt  worked example of a change request">
+<article class="card"><div class="shot"><img src="../assets/img/motion-with-claude-1-02dca972-s.webp" srcset="../assets/img/motion-with-claude-1-02dca972-s.webp 800w, ../assets/img/motion-with-claude-1-02dca972.webp 1198w" sizes="(min-width:1000px) 520px, (min-width:700px) 45vw, 92vw" width="1198" height="686" alt="" loading="lazy" decoding="async"></div>
+<div class="body"><h2><a href="../r/motion-with-claude/">Create Motion Graphics With Claude</a></h2><p>A clean vertical Remotion starter with a kinetic title, a 3D card and a rolling counter, plus a Claude skill that edits it for you.</p><div class="meta mono"><span>Remotion template</span><span>v1.0.0</span></div></div>
+<span class="tag"><span class="sr">Collection </span>VIDEO</span></article></li></ul></section>
+</main>
+<footer class="foot mono"><span>ROWN VAULT by <a href="https://www.instagram.com/rownarchive/" rel="noopener">@rownarchive</a></span><span>No cookies, no tracking, no sign-up</span></footer>
+</div>
+</body>
+</html>

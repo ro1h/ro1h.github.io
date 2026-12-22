@@ -1,0 +1,15 @@
+scroll-craft: quick guide
+
+What it does: It builds immersive scroll-driven websites that feel intentional and crafted
+
+Try these first:
+1. Standards: It uses a real design standard with ten approved immersive websites as reference
+2. Interactions: It combines scroll animation with meaningful interaction in one process
+3. Multiple: It creates three completely different pages using the same skill and engine
+
+Good for: landing pages (that captivate users), story sites (with immersive scrolling), websites (that feel premium)
+
+Get it free: https://github.com/nateherkai/scroll-craft
+License: MIT. Checked on 2026-12-22. Read the instructions before you install anything.
+
+Free from @rownarchive

@@ -1,0 +1,3 @@
+# The repository ignores images; this site needs them.
+!*.png
+!*.webp

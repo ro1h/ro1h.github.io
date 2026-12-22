@@ -1,0 +1,22 @@
+A Claude skill that builds a voice profile from your own texts, with a quote as evidence for every trait, and then writes in that voice.
+
+You need:
+- 3 to 5 texts you wrote yourself
+- Claude or another AI assistant
+- Python 3.10 or newer only for the optional script
+
+Steps:
+1. Collect 3 to 5 of your own texts and remove private details
+2. Ask for your voice profile
+3. Correct the profile and save it
+4. Ask for new text in your voice, with your facts
+5. Correct sentences that are not you and update the profile
+
+Good to know:
+- Will not be identical to you
+- Does not know your opinions or experiences
+- Not meant to avoid AI detectors or imitate others
+
+The files are in the PROMPT collection: write-like-you-1.0.0.zip
+
+Free from @rownarchive

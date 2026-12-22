@@ -1,0 +1,16 @@
+spritefusion-pixel-snapper: quick guide
+
+What it does: It snaps pixels to a perfect grid for clean pixel art
+
+Try these first:
+1. Snap: Pixels align perfectly with a grid for consistent artwork.
+2. Color palette: Colors are tied to a strict quantized palette for uniformity.
+3. Custom palette: Use your own color palette for specific design needs.
+
+Good for: fix ai art (clean up messes), game assets (look sharp in games), grid align (perfect pixel art)
+
+Get it free: https://github.com/Hugo-Dz/spritefusion-pixel-snapper
+Website: https://www.spritefusion.com/pixel-snapper
+License: MIT. Checked on 2026-12-22. Read the instructions before you install anything.
+
+Free from @rownarchive

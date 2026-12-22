@@ -1,0 +1,16 @@
+Capso: quick guide
+
+What it does: It captures and edits screenshots with built-in tools and OCR.
+
+Try these first:
+1. OCR text: Copy text from screenshots directly to clipboard using OCR.
+2. Auto-redact PII: Automatically hide sensitive info like emails and numbers locally.
+3. Pixel-precise: Resize or nudge selections with arrow keys for perfect capture.
+
+Good for: edit on fly (add notes quickly), ocr text (extract text easily), capture fast (quick screen grabs)
+
+Get it free: https://github.com/lzhgus/Capso
+Website: https://lzhgus.com/app/capso
+License: MIT. Checked on 2026-12-22. Read the instructions before you install anything.
+
+Free from @rownarchive

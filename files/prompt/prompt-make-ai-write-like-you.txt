@@ -1,0 +1,46 @@
+Copy-paste prompts (work in Claude, ChatGPT and most other assistants)
+
+Prompt 1: build your voice profile (once)
+
+You will build a voice profile from texts I wrote myself, so you can later write the way I do.
+
+RULES
+- Every trait needs a short quote from my samples as evidence. No quote, no trait.
+- A habit must appear in at least 2 samples. Otherwise put it under "Seen once".
+- Describe behaviour, not compliments. "Opens with a fact, no greeting" is useful. "Warm and authentic" is not.
+- Include what I never do.
+- Label counted figures as estimates unless you really measured them.
+
+FILL IN
+1. In one sentence: how I write
+2. Rhythm: average sentence length, share of very short sentences, contractions, questions, exclamation marks, dashes, emoji
+3. Habits with quotes: openings, endings, word choice, how I make a point, humour or emotion
+4. Never does
+5. Signature phrases
+6. Seen once
+7. Changes by situation
+
+Then ask me: "What is wrong or missing here?"
+
+SAMPLE 1: """[PASTE]"""
+SAMPLE 2: """[PASTE]"""
+SAMPLE 3: """[PASTE]"""
+
+---
+
+Prompt 2: write with it (every time)
+
+Write the text below in my voice. The voice comes from the profile, the facts come from me.
+
+- Do not reuse whole sentences from my samples. At most one signature phrase.
+- If a fact is missing, write [YOU: ...]. Never invent an anecdote, number or opinion.
+- Avoid unless my profile shows them: "Let's dive in", "game-changer", "It's not just X, it's Y", automatic groups of three, a closing summary.
+- Check before answering: opening, ending, sentence length and punctuation match the profile.
+
+Give me the text first. Then, in at most three lines: what you matched, any gap, and the sentence you are least sure about.
+
+MY PROFILE: """[PASTE]"""
+WHAT I NEED: [what it is, who it is for, how long]
+FACTS TO USE: [list them]
+
+Free from @rownarchive

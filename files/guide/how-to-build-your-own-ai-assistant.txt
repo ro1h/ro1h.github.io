@@ -1,0 +1,22 @@
+A free local assistant in one readable Python file, with a personality, memory, a to-do list and one folder it can read. Includes a Claude Project version.
+
+You need:
+- Python 3.10 or newer
+- Ollama with a model that supports tools (tested: qwen3:14b)
+- Or a Claude account for the Project version
+
+Steps:
+1. Install Ollama and pull a model
+2. Run python assistant.py --check
+3. Edit persona.md
+4. Put your notes in the files folder
+5. Start python assistant.py
+
+Good to know:
+- No internet, calendar, email or reminders
+- Reads text files only, up to 12,000 characters each
+- Local models make mistakes
+
+The files are in the TOOLS collection: ai-assistant-1.0.0.zip
+
+Free from @rownarchive

@@ -1,0 +1,19 @@
+Your first animation with code
+
+1. Install Node.js: nodejs.org
+2. Run: npx create-video@latest
+3. Put this inside a component:
+
+const frame = useCurrentFrame();
+const pop = spring({frame, fps: 30, config: {damping: 6}});
+const turn = interpolate(pop, [0, 1], [180, 0]);
+
+Use pop as the scale and turn as rotateY on any element.
+
+4. Render it: npx remotion render
+
+Low damping is bouncy, high damping is calm.
+
+Remotion is free for individuals and companies with up to 3 people: https://www.remotion.dev
+
+Free from @rownarchive

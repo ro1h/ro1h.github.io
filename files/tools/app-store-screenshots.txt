@@ -1,0 +1,16 @@
+app-store-screenshots: quick guide
+
+What it does: It turns raw screenshots into ad-style slides with readable text
+
+Try these first:
+1. Connects: Let elements span across multiple connected screenshots on one canvas
+2. Exports PNGs: Creates exact PNG bundles for all required App Store and Google Play sizes
+3. Switch themes: Pick from 18 named visual styles with deep specs and headline copy
+
+Good for: highlight (showcase app features), text overlay (add readable labels), image resize (fit store specs)
+
+Get it free: https://github.com/ParthJadhav/app-store-screenshots
+Website: https://www.parthjadhav.com/products/app-store-screenshots
+License: MIT. Checked on 2026-12-22. Read the instructions before you install anything.
+
+Free from @rownarchive

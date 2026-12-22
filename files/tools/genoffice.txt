@@ -1,0 +1,16 @@
+genoffice: quick guide
+
+What it does: It lets you speak commands to edit real Word, Excel and PowerPoint files
+
+Try these first:
+1. AI edits: Edits show as tracked changes and diffs with one click
+2. Real file: The AI reads the file, makes the change, and shows what it touched
+3. Search by: Find files by what they say, not just their names or folders
+
+Good for: voice edit (change text quickly), dictate notes (add comments easily), format fast (style with commands)
+
+Get it free: https://github.com/genspark-ai/genoffice
+Website: https://genoffice.ai/
+License: Apache-2.0. Checked on 2026-12-22. Read the instructions before you install anything.
+
+Free from @rownarchive
