@@ -78,10 +78,28 @@
   ],
   "library": [
     {
+      "id": "f05_ausesesame_app",
+      "group": "TOOLS",
+      "title": "Sesame",
+      "page": "tools/#sesame"
+    },
+    {
+      "id": "f05_atutti",
+      "group": "TOOLS",
+      "title": "tutti",
+      "page": "tools/#tutti"
+    },
+    {
       "id": "f05_aphotoreducer_com",
       "group": "TOOLS",
       "title": "PhotoReducer",
       "page": "tools/#photoreducer"
+    },
+    {
+      "id": "f05_aopensourcephotoeditor_com",
+      "group": "TOOLS",
+      "title": "Image Ready",
+      "page": "tools/#image-ready"
     },
     {
       "id": "f05_aimagetoascii_art",

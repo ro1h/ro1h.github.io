@@ -1,0 +1,16 @@
+tutti: quick guide
+
+What it does: It connects multiple AI agents in a shared workspace for real-time collaboration
+
+Try these first:
+1. Real-time: Agents see each other's files, tasks, and app outputs instantly.
+2. Reference: Click '+' to pull in files, app outputs, or past agent conversations.
+3. Use apps: AI tools like image generation and coding can work on the same project.
+
+Good for: workflows (with shared context), ai handoff (without rework), file sharing (in real time)
+
+Get it free: https://github.com/tutti-os/tutti
+Website: https://tutti.sh/
+License: Apache-2.0. Checked on 2026-12-23. Read the instructions before you install anything.
+
+Free from @rownarchive

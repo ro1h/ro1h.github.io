@@ -1,0 +1,13 @@
+Sesame: quick guide
+
+What it does: It lets you manage passwords, 2FA codes and recovery info offline without an account.
+
+Try these first:
+1. Offline Access: Your vault opens locally without needing an internet connection.
+2. Test Backups: You can save an encrypted copy to another drive and test recovery.
+3. No Uploads: Imports and exports are handled locally, never sent to servers.
+
+Open it here: https://usesesame.app/
+Checked on 2026-12-23. Read the current terms before you upload anything private.
+
+Free from @rownarchive

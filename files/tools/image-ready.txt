@@ -1,0 +1,13 @@
+Image Ready: quick guide
+
+What it does: It resizes product photos to fit different marketplace requirements in one batch
+
+Try these first:
+1. Batch resizing: Resize up to 100 photos at once for multiple marketplaces.
+2. No file: Images are processed entirely in your browser without uploading.
+3. Custom sizes: Resize to any width and height with the custom size tool.
+
+Open it here: https://www.resizet.com/
+Checked on 2026-12-23. Read the current terms before you upload anything private.
+
+Free from @rownarchive
