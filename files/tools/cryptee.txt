@@ -1,0 +1,13 @@
+Cryptee: quick guide
+
+What it does: It stores your photos and documents with end-to-end encryption in the cloud
+
+Try these first:
+1. No unencrypted: Cryptee doesn't store any unencrypted data so it can't be accessed by anyone.
+2. Search: Use hashtags and typo-tolerant search to find your files quickly.
+3. Ghost albums: Hide your private memories in ghost albums that no one else can see.
+
+Open it here: https://crypt.ee/
+Checked on 2026-12-23. Read the current terms before you upload anything private.
+
+Free from @rownarchive
