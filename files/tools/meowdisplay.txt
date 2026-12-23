@@ -1,0 +1,13 @@
+MeowDisplay: quick guide
+
+What it does: It turns your iPhone or iPad into a second display for your Mac
+
+Try these first:
+1. Arrange panes: Split Mac windows into tabs or side-by-side panes.
+2. Switch: Tap the screen edge to open a column of windows.
+3. Float windows: Move and resize windows over your layout with touch.
+
+Open it here: https://meowdisplay.app/
+Checked on 2026-12-23. Read the current terms before you upload anything private.
+
+Free from @rownarchive

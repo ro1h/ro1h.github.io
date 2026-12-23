@@ -108,16 +108,46 @@
       "page": "tools/#image-ready"
     },
     {
+      "id": "f05_aopenart_ai",
+      "group": "TOOLS",
+      "title": "OpenArt",
+      "page": "tools/#openart"
+    },
+    {
+      "id": "f05_ameowdisplay_app",
+      "group": "TOOLS",
+      "title": "MeowDisplay",
+      "page": "tools/#meowdisplay"
+    },
+    {
       "id": "f05_aimagetoascii_art",
       "group": "TOOLS",
       "title": "Image to ASCII",
       "page": "tools/#image-to-ascii"
     },
     {
+      "id": "f05_afotor_com",
+      "group": "TOOLS",
+      "title": "Fotor",
+      "page": "tools/#fotor"
+    },
+    {
       "id": "f05_acrypt_ee",
       "group": "TOOLS",
       "title": "Cryptee",
       "page": "tools/#cryptee"
+    },
+    {
+      "id": "f05_acompressmyphotos_com",
+      "group": "TOOLS",
+      "title": "CompressMyPhotos",
+      "page": "tools/#compressmyphotos"
+    },
+    {
+      "id": "f05_acompressjpeg_com",
+      "group": "TOOLS",
+      "title": "CompressJPEG",
+      "page": "tools/#compressjpeg"
     },
     {
       "id": "f05_a9router",

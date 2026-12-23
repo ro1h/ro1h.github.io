@@ -1,0 +1,13 @@
+OpenArt: quick guide
+
+What it does: It turns your ideas into images, videos and music using top AI models
+
+Try these first:
+1. Create videos: Direct a short film by typing prompts or dropping reference images.
+2. Edit AI: Erase, expand, swap backgrounds on the same canvas without leaving the platform.
+3. consistent: Make AI characters with reference images or text and use them across projects.
+
+Open it here: https://openart.ai/
+Checked on 2026-12-23. Read the current terms before you upload anything private.
+
+Free from @rownarchive
