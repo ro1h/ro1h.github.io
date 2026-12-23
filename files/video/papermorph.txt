@@ -1,0 +1,16 @@
+Papermorph: quick guide
+
+What it does: It turns textbooks into narrated, interactive web lessons with no server needed
+
+Try these first:
+1. No server: A book is a folder you can host anywhere.
+2. Animated: Formulas, diagrams and scenes change step by step as the narration explains.
+3. Interactive: For children who can't read yet, the film stops for a game.
+
+Good for: lessons (from textbooks quickly), add narration (to static content), share lessons (offline with students)
+
+Get it free: https://github.com/DozenTwelve/Papermorph
+Website: https://papermorph.diamonddoge.org/
+License: MIT. Checked on 2026-12-22. Read the instructions before you install anything.
+
+Free from @rownarchive

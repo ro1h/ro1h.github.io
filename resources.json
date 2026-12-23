@@ -192,6 +192,12 @@
       "page": "tools/#sprite-gen"
     },
     {
+      "id": "f05_aspoolman",
+      "group": "TOOLS",
+      "title": "Spoolman",
+      "page": "tools/#spoolman"
+    },
+    {
       "id": "f05_asill",
       "group": "TOOLS",
       "title": "sill",
@@ -220,6 +226,12 @@
       "group": "TOOLS",
       "title": "parlor",
       "page": "tools/#parlor"
+    },
+    {
+      "id": "f05_apapermorph",
+      "group": "VIDEO",
+      "title": "Papermorph",
+      "page": "video/#papermorph"
     },
     {
       "id": "f05_amoss_tts_nano",
