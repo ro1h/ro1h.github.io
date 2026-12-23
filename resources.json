@@ -114,10 +114,22 @@
       "page": "tools/#openart"
     },
     {
+      "id": "f05_aonetoolbox_dev",
+      "group": "TOOLS",
+      "title": "OneToolBox",
+      "page": "tools/#onetoolbox"
+    },
+    {
       "id": "f05_ameowdisplay_app",
       "group": "TOOLS",
       "title": "MeowDisplay",
       "page": "tools/#meowdisplay"
+    },
+    {
+      "id": "f05_ajscreenfix_com",
+      "group": "TOOLS",
+      "title": "JScreenFix",
+      "page": "tools/#jscreenfix"
     },
     {
       "id": "f05_aimagetoascii_art",
@@ -130,6 +142,12 @@
       "group": "TOOLS",
       "title": "Fotor",
       "page": "tools/#fotor"
+    },
+    {
+      "id": "f05_aezgif_com",
+      "group": "TOOLS",
+      "title": "EZGIF",
+      "page": "tools/#ezgif"
     },
     {
       "id": "f05_acrypt_ee",
@@ -148,6 +166,12 @@
       "group": "TOOLS",
       "title": "CompressJPEG",
       "page": "tools/#compressjpeg"
+    },
+    {
+      "id": "f05_aburst_shopify_com",
+      "group": "TOOLS",
+      "title": "Burst",
+      "page": "tools/#burst"
     },
     {
       "id": "f05_a9router",

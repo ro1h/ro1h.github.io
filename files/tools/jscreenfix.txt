@@ -1,0 +1,13 @@
+JScreenFix: quick guide
+
+What it does: It flashes colors over stuck pixels to help them return to normal.
+
+Try these first:
+1. No download: Runs directly in your browser without installation.
+2. Works: Fixes stuck pixels on monitors, phones, tablets, and TVs.
+3. Safe: Does not harm your display or change device settings.
+
+Open it here: https://www.jscreenfix.com/
+Checked on 2026-12-23. Read the current terms before you upload anything private.
+
+Free from @rownarchive

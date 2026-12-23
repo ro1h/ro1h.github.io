@@ -1,0 +1,13 @@
+EZGIF: quick guide
+
+What it does: It lets you create and edit animated GIFs and other image formats online
+
+Try these first:
+1. Convert formats: It converts between GIF, APNG, WebP, AVIF, and more.
+2. Resize: You can resize, crop, and optimize images and videos.
+3. Add reflections: It adds fading mirror reflections to animated GIFs.
+
+Open it here: https://ezgif.com/
+Checked on 2026-12-23. Read the current terms before you upload anything private.
+
+Free from @rownarchive
