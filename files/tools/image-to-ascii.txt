@@ -1,0 +1,13 @@
+Image to ASCII: quick guide
+
+What it does: It converts images into ASCII art directly in your browser
+
+Try these first:
+1. No Upload: Process images locally in your browser without sending them anywhere.
+2. Multiple: Export as TXT, PNG, SVG, or Markdown for different uses.
+3. Adjustable: Choose from presets like Neon or Fine Art and tweak details.
+
+Open it here: https://imagetoascii.art/
+Checked on 2026-12-23. Read the current terms before you upload anything private.
+
+Free from @rownarchive

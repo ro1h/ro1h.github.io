@@ -78,6 +78,18 @@
   ],
   "library": [
     {
+      "id": "f05_aphotoreducer_com",
+      "group": "TOOLS",
+      "title": "PhotoReducer",
+      "page": "tools/#photoreducer"
+    },
+    {
+      "id": "f05_aimagetoascii_art",
+      "group": "TOOLS",
+      "title": "Image to ASCII",
+      "page": "tools/#image-to-ascii"
+    },
+    {
       "id": "prompt_write-like-you",
       "group": "PROMPT",
       "title": "Prompt: Make AI Write Like You",
