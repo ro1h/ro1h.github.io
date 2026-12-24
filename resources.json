@@ -78,6 +78,12 @@
   ],
   "library": [
     {
+      "id": "f05_awrite_it_down_com",
+      "group": "TOOLS",
+      "title": "Write It Down",
+      "page": "tools/#write-it-down"
+    },
+    {
       "id": "f05_aunicornicons_com",
       "group": "TOOLS",
       "title": "Unicorn Icons",
@@ -102,6 +108,12 @@
       "page": "tools/#slidebyside"
     },
     {
+      "id": "f05_aorganicmaps_app",
+      "group": "TOOLS",
+      "title": "Organic Maps",
+      "page": "tools/#organic-maps"
+    },
+    {
       "id": "f05_anavidrome_org",
       "group": "TOOLS",
       "title": "Navidrome",
@@ -120,6 +132,12 @@
       "page": "tools/#magic-eraser"
     },
     {
+      "id": "f05_ajitsi_org",
+      "group": "TOOLS",
+      "title": "Jitsi",
+      "page": "tools/#jitsi"
+    },
+    {
       "id": "f05_aiphe0990f7bb",
       "group": "TOOLS",
       "title": "Set up and customize Live Captions",
@@ -130,6 +148,12 @@
       "group": "TOOLS",
       "title": "Death to Stock",
       "page": "tools/#death-to-stock"
+    },
+    {
+      "id": "f05_abuildcores_com",
+      "group": "TOOLS",
+      "title": "3D PC Builder and Part Picke",
+      "page": "tools/#3d-pc-builder-and-part-picke"
     },
     {
       "id": "f05_abitwarden_com",

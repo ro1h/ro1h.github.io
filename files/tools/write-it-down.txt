@@ -1,0 +1,13 @@
+Write It Down: quick guide
+
+What it does: It turns your Google Sheet into a simple budget tracker with one payment.
+
+Try these first:
+1. categories: Add your own income and expense categories to fit your life.
+2. One-time setup: Set up your sheet in minutes with a step-by-step guide.
+3. Private data: Your money details stay in your Drive, not shared online.
+
+Open it here: https://write-it-down.com
+Checked on 2026-12-24. Read the current terms before you upload anything private.
+
+Free from @rownarchive
