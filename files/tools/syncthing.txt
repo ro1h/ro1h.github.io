@@ -1,0 +1,13 @@
+Syncthing: quick guide
+
+What it does: It syncs files between your devices without using a central server.
+
+Try these first:
+1. Secure Sync: All communication is secured with TLS and perfect forward secrecy.
+2. Private Data: Your data stays on your devices, not stored anywhere else.
+3. Easy Setup: It works over LAN or the internet with no advanced configuration.
+
+Open it here: https://syncthing.net/
+Checked on 2026-12-24. Read the current terms before you upload anything private.
+
+Free from @rownarchive

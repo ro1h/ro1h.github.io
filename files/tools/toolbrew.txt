@@ -1,0 +1,13 @@
+Toolbrew: quick guide
+
+What it does: It turns messy text into clean, usable formats instantly
+
+Try these first:
+1. Date math: Add or subtract days from a date with one click.
+2. Text case: Convert text to title case or sentence case automatically.
+3. Binary code: Turn text into binary and back with no effort.
+
+Open it here: https://toolbrew.co/
+Checked on 2026-12-24. Read the current terms before you upload anything private.
+
+Free from @rownarchive

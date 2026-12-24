@@ -1,0 +1,13 @@
+Moonshine: quick guide
+
+What it does: It turns voice into text without leaving your device
+
+Try these first:
+1. No internet: Everything runs in your browser using WebAssembly.
+2. Fast typing: Live transcription that keeps up with you as you talk.
+3. Natural voices: Use natural voices in 16 languages and clone your own voice.
+
+Open it here: https://moonshine.ai/
+Checked on 2026-12-24. Read the current terms before you upload anything private.
+
+Free from @rownarchive

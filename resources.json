@@ -78,10 +78,46 @@
   ],
   "library": [
     {
+      "id": "f05_aunicornicons_com",
+      "group": "TOOLS",
+      "title": "Unicorn Icons",
+      "page": "tools/#unicorn-icons"
+    },
+    {
+      "id": "f05_atoolbrew_co",
+      "group": "TOOLS",
+      "title": "Toolbrew",
+      "page": "tools/#toolbrew"
+    },
+    {
+      "id": "f05_asyncthing_net",
+      "group": "TOOLS",
+      "title": "Syncthing",
+      "page": "tools/#syncthing"
+    },
+    {
+      "id": "f05_aslidebyside_com",
+      "group": "TOOLS",
+      "title": "SlideBySide",
+      "page": "tools/#slidebyside"
+    },
+    {
       "id": "f05_anavidrome_org",
       "group": "TOOLS",
       "title": "Navidrome",
       "page": "tools/#navidrome"
+    },
+    {
+      "id": "f05_amoonshine_ai",
+      "group": "TOOLS",
+      "title": "Moonshine",
+      "page": "tools/#moonshine"
+    },
+    {
+      "id": "f05_amagicstudio_com",
+      "group": "TOOLS",
+      "title": "Magic Eraser",
+      "page": "tools/#magic-eraser"
     },
     {
       "id": "f05_aiphe0990f7bb",
@@ -90,10 +126,22 @@
       "page": "tools/#set-up-and-customize-live-captions"
     },
     {
+      "id": "f05_adeathtothestockphoto_com",
+      "group": "TOOLS",
+      "title": "Death to Stock",
+      "page": "tools/#death-to-stock"
+    },
+    {
       "id": "f05_abitwarden_com",
       "group": "TOOLS",
       "title": "Bitwarden",
       "page": "tools/#bitwarden"
+    },
+    {
+      "id": "f05_a123rf_com",
+      "group": "TOOLS",
+      "title": "123RF",
+      "page": "tools/#123rf"
     },
     {
       "id": "f05_awarpimage_com",

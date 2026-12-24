@@ -1,0 +1,13 @@
+Unicorn Icons: quick guide
+
+What it does: It lets you customize and download animated icons for your projects in minutes.
+
+Try these first:
+1. Color editor: Change icon colors directly in the browser without design tools.
+2. Export formats: Download icons as Lottie, Rive, SVG, GIF, WebM, or PNG.
+3. No setup: Works with React, Vue, iOS, Android, and Flutter instantly.
+
+Open it here: https://unicornicons.com
+Checked on 2026-12-24. Read the current terms before you upload anything private.
+
+Free from @rownarchive
