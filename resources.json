@@ -78,6 +78,24 @@
   ],
   "library": [
     {
+      "id": "f05_anavidrome_org",
+      "group": "TOOLS",
+      "title": "Navidrome",
+      "page": "tools/#navidrome"
+    },
+    {
+      "id": "f05_aiphe0990f7bb",
+      "group": "TOOLS",
+      "title": "Set up and customize Live Captions",
+      "page": "tools/#set-up-and-customize-live-captions"
+    },
+    {
+      "id": "f05_abitwarden_com",
+      "group": "TOOLS",
+      "title": "Bitwarden",
+      "page": "tools/#bitwarden"
+    },
+    {
       "id": "f05_awarpimage_com",
       "group": "TOOLS",
       "title": "WarpImage",
@@ -90,6 +108,12 @@
       "page": "tools/#sesame"
     },
     {
+      "id": "f05_aunblurimage_ai",
+      "group": "TOOLS",
+      "title": "Unblurimage.Ai",
+      "page": "tools/#unblurimage-ai"
+    },
+    {
       "id": "f05_atutti",
       "group": "TOOLS",
       "title": "tutti",
@@ -100,6 +124,12 @@
       "group": "TOOLS",
       "title": "PhotoReducer",
       "page": "tools/#photoreducer"
+    },
+    {
+      "id": "f05_aopenwhispr_com",
+      "group": "TOOLS",
+      "title": "OpenWhispr",
+      "page": "tools/#openwhispr"
     },
     {
       "id": "f05_aopensourcephotoeditor_com",
@@ -118,6 +148,12 @@
       "group": "TOOLS",
       "title": "OneToolBox",
       "page": "tools/#onetoolbox"
+    },
+    {
+      "id": "f05_amytimecardcalculator_com",
+      "group": "TOOLS",
+      "title": "Time Card Calculator",
+      "page": "tools/#time-card-calculator"
     },
     {
       "id": "f05_ameowdisplay_app",
@@ -178,6 +214,12 @@
       "group": "TOOLS",
       "title": "Excel to Markdown",
       "page": "tools/#excel-to-markdown"
+    },
+    {
+      "id": "f05_adraftbit_com",
+      "group": "TOOLS",
+      "title": "Draftbit",
+      "page": "tools/#draftbit"
     },
     {
       "id": "f05_acrypt_ee",

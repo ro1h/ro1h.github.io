@@ -1,0 +1,12 @@
+Set up and customize Live Captions: quick guide
+
+What it does: It turns spoken audio into real-time text on your iPhone screen
+
+Try these first:
+1. Transcribe: Save captions from calls for up to one hour after the call ends.
+2. Customize text: Change the size, color, and appearance of the captions.
+
+Official steps: https://support.apple.com/guide/iphone/iphe0990f7bb/ios
+Checked on 2026-12-24. Menus can differ per version.
+
+Free from @rownarchive
