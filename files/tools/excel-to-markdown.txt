@@ -1,0 +1,13 @@
+Excel to Markdown: quick guide
+
+What it does: It turns an Excel workbook into clean Markdown tables directly in your browser.
+
+Try these first:
+1. processing: Files are processed locally without uploading to a server.
+2. Multiple sheets: Convert multiple sheets with clear Markdown headings for each.
+3. Auto alignment: Automatically aligns columns and adjusts spacing in the output.
+
+Open it here: https://exceltomd.com/excel-to-markdown
+Checked on 2026-12-23. Read the current terms before you upload anything private.
+
+Free from @rownarchive

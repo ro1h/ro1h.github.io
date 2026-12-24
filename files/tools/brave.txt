@@ -1,0 +1,13 @@
+Brave: quick guide
+
+What it does: It blocks ads and tracking to make browsing faster and more private.
+
+Try these first:
+1. Blocks Ads: Stops video, search, and social media ads from loading.
+2. No Cookies: Hides those annoying 'Accept cookies?' prompts automatically.
+3. Saves Data: Uses less data and battery by not loading unnecessary ads.
+
+Open it here: https://brave.com/
+Checked on 2026-12-23. Read the current terms before you upload anything private.
+
+Free from @rownarchive

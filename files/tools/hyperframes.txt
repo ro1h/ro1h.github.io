@@ -1,0 +1,13 @@
+HyperFrames: quick guide
+
+What it does: It turns long videos into captioned clips with music and effects.
+
+Try these first:
+1. AI agent: Ask your AI agent to cut, caption and add music automatically.
+2. Custom effects: Choose from over 200 effects like 3D titles or animated charts.
+3. No coding: Create videos by writing HTML and converting to MP4 instantly.
+
+Open it here: https://hyperframes.heygen.com/
+Checked on 2026-12-23. Read the current terms before you upload anything private.
+
+Free from @rownarchive
