@@ -1,0 +1,13 @@
+JPEG Compressor: quick guide
+
+What it does: It compresses photos without losing quality or important details
+
+Try these first:
+1. Resize while: Set custom width and height to resize during compression.
+2. Shrink: Compress to a specific file size in KB, MB, or reduce by percentage.
+3. No server: All image processing happens locally in your browser.
+
+Open it here: https://jpegcompressor.com/
+Checked on 2026-12-25. Read the current terms before you upload anything private.
+
+Free from @rownarchive

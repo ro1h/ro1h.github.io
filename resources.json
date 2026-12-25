@@ -78,6 +78,12 @@
   ],
   "library": [
     {
+      "id": "f05_ajpegcompressor_com",
+      "group": "TOOLS",
+      "title": "JPEG Compressor",
+      "page": "tools/#jpeg-compressor"
+    },
+    {
       "id": "f05_aunicornicons_com",
       "group": "TOOLS",
       "title": "Unicorn Icons",
@@ -328,12 +334,6 @@
       "group": "TOOLS",
       "title": "CompressJPEG",
       "page": "tools/#compressjpeg"
-    },
-    {
-      "id": "f05_aburst_shopify_com",
-      "group": "TOOLS",
-      "title": "Burst",
-      "page": "tools/#burst"
     },
     {
       "id": "f05_abrave_com",
