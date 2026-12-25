@@ -22,7 +22,7 @@ button.s,a.s{background:#ffffff1f;color:#fff6ea;flex:1}button:focus-visible,a:fo
 <div class="row" id="got" hidden><button class="s" id="mine" type="button">Make one for someone else</button></div></div>
 <script>
 const $=i=>document.getElementById(i),C=$('c'),gl=C.getContext('webgl',{alpha:false,antialias:false,preserveDrawingBuffer:true});
-const N=24000,SNOW=900,T=N+SNOW,TAU=Math.PI*2,R=Math.random;
+const N=24000,SNOW=900,T=N+SNOW,TAU=Math.PI*2,R=(()=>{let a=2512;return()=>{a=a+0x6D2B79F5|0;let t=Math.imul(a^a>>>15,1|a);t=t+Math.imul(t^t>>>7,61|t)^t;return((t^t>>>14)>>>0)/4294967296}})();
 const tree=new Float32Array(T*3),word=new Float32Array(T*3),col=new Float32Array(T*3),meta=new Float32Array(T*3);
 const PAL={g:[[.05,.36,.17],[.09,.55,.25],[.15,.44,.2]],o:[1,.55,.16],y:[1,.83,.42],r:[1,.2,.16],w:[.95,.97,1]};
 for(let i=0;i<T;i++){let x,y,z,c,s=1.5,k=0;const u=R();
@@ -51,7 +51,7 @@ const sh=(k,s)=>{const o=gl.createShader(k);gl.shaderSource(o,s);gl.compileShade
 gl.attachShader(P,sh(gl.VERTEX_SHADER,VS));gl.attachShader(P,sh(gl.FRAGMENT_SHADER,FS));gl.linkProgram(P);gl.useProgram(P);
 const B={};for(const[k,d]of Object.entries({a:tree,b:word,c:col,m:meta})){B[k]=gl.createBuffer();gl.bindBuffer(gl.ARRAY_BUFFER,B[k]);gl.bufferData(gl.ARRAY_BUFFER,d,gl.STATIC_DRAW);const l=gl.getAttribLocation(P,k);gl.enableVertexAttribArray(l);gl.vertexAttribPointer(l,3,gl.FLOAT,false,0,0)}
 const U=k=>gl.getUniformLocation(P,k),L={};['t','g','q','ang','asp','px','zoom'].forEach(k=>L[k]=U(k));gl.enable(gl.BLEND);gl.blendFunc(gl.ONE,gl.ONE);gl.clearColor(.027,.022,.04,1);
-let W,H,asp,zoom;function size(){const d=Math.min(devicePixelRatio||1,2);W=C.width=innerWidth*d;H=C.height=innerHeight*d;gl.viewport(0,0,W,H);asp=W/H;zoom=Math.min(2.2,asp*3.95);gl.uniform1f(L.asp,asp);gl.uniform1f(L.zoom,zoom);gl.uniform1f(L.px,H/960*1.18);if(name)spell(name)}
+let W,H,asp,zoom;function size(){const d=Math.min(devicePixelRatio||1,2);W=C.width=innerWidth*d;H=C.height=innerHeight*d;gl.viewport(0,0,W,H);asp=W/H;zoom=Math.min(2.2,asp*3.95);gl.uniform1f(L.asp,asp);gl.uniform1f(L.zoom,zoom);gl.uniform1f(L.px,H/960*1.5);if(name)spell(name)}
 let name='',from='';
 function spell(s){const k=document.createElement('canvas');k.width=1100;k.height=420;const x=k.getContext('2d');x.fillStyle='#fff';x.textAlign='center';x.textBaseline='middle';let f=300;do{x.font='800 '+f+'px Inter,"Segoe UI",Arial,sans-serif';f-=6}while(x.measureText(s).width>1050&&f>40);x.fillText(s,550,215);
  const d=x.getImageData(0,0,1100,420).data,q=[];for(let y=0;y<420;y+=2)for(let i=0;i<1100;i+=2)if(d[(y*1100+i)*4+3]>120)q.push(i,y);if(!q.length)return false;
