@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>A Christmas tree made of light</title><meta name="description" content="Type a name. Get a Christmas tree made of light. Free, no account.">
+<meta name="theme-color" content="#07060a"><meta property="og:title" content="Someone made you a Christmas tree"><meta property="og:description" content="Open it. Then tap the tree."><meta property="og:type" content="website">
+<style>
+*{box-sizing:border-box;margin:0}html,body{height:100%;background:#07060a;color:#fff6ea;font-family:Inter,"Segoe UI",system-ui,sans-serif;overflow:hidden;-webkit-tap-highlight-color:transparent}
+canvas{position:fixed;inset:0;width:100%;height:100%;display:block;cursor:pointer}
+#top{position:fixed;top:max(34px,env(safe-area-inset-top));left:0;right:0;text-align:center;pointer-events:none;padding:0 20px;transition:opacity .8s}
+#top small{display:block;font-size:14px;letter-spacing:.02em;color:#e8c9a4;margin-bottom:6px}#top b{font:italic 400 38px/1.1 Georgia,serif;overflow-wrap:anywhere}
+#ui{position:fixed;left:0;right:0;bottom:max(26px,env(safe-area-inset-bottom));display:grid;gap:10px;justify-items:center;padding:0 20px}
+form,.row{display:flex;gap:8px;width:100%;max-width:420px}
+input{flex:1;min-width:0;height:54px;border-radius:16px;border:1px solid #ffffff2e;background:#17131bd9;color:#fff;font:500 18px Inter,"Segoe UI",sans-serif;padding:0 18px;outline:none}input:focus{border-color:#ff8a2a}input::placeholder{color:#b9aca5}
+button,a.b{height:54px;border-radius:16px;border:0;padding:0 20px;font:650 17px Inter,"Segoe UI",sans-serif;background:#ff7a1a;color:#1a0b02;cursor:pointer;text-decoration:none;display:inline-flex;align-items:center;justify-content:center;white-space:nowrap}
+button.s,a.s{background:#ffffff1f;color:#fff6ea;flex:1}button:focus-visible,a:focus-visible{outline:3px solid #ffd08a;outline-offset:2px}
+#hint{font-size:15px;color:#d9c9bd;text-align:center;min-height:20px}[hidden]{display:none!important}
+</style></head><body>
+<canvas id="c" aria-label="A Christmas tree made of thousands of small lights. Tap it to turn the lights into a name."></canvas>
+<div id="top"><small id="t1"></small><b id="t2"></b></div>
+<div id="ui"><div id="hint" aria-live="polite"></div>
+<form id="f"><input id="n" maxlength="12" placeholder="Type a name" aria-label="Name" autocomplete="off" spellcheck="false"><button>Light it up</button></form>
+<div class="row" id="share" hidden><button id="copy" type="button">Copy gift link</button><button class="s" id="again" type="button">New name</button></div>
+<div class="row" id="got" hidden><button class="s" id="mine" type="button">Make one for someone else</button></div></div>
+<script>
+const $=i=>document.getElementById(i),C=$('c'),gl=C.getContext('webgl',{alpha:false,antialias:false,preserveDrawingBuffer:true});
+const N=24000,SNOW=900,T=N+SNOW,TAU=Math.PI*2,R=Math.random;
+const tree=new Float32Array(T*3),word=new Float32Array(T*3),col=new Float32Array(T*3),meta=new Float32Array(T*3);
+const PAL={g:[[.05,.36,.17],[.09,.55,.25],[.15,.44,.2]],o:[1,.55,.16],y:[1,.83,.42],r:[1,.2,.16],w:[.95,.97,1]};
+for(let i=0;i<T;i++){let x,y,z,c,s=1.5,k=0;const u=R();
+ if(i>=N){x=(R()-.5)*5;y=R()*4.6-2.2;z=(R()-.5)*4;c=PAL.w;s=1.4+R()*2;k=2}
+ else if(i<420){const a=TAU*R(),m=R();const p=Math.floor(a/TAU*5+.5)/5*TAU,d=Math.abs(a-p)/(TAU/10),r=.2*(1-.62*Math.pow(d,.8))*Math.sqrt(m);x=Math.sin(a)*r;y=1.53+Math.cos(a)*r;z=(R()-.5)*.05;c=PAL.y;s=2.6;k=1}
+ else if(i<3000){const h=(i-420)/2580,a=h*TAU*6.5,r=(1-h)*.98+.03;x=Math.cos(a)*r+(R()-.5)*.035;y=-1.25+h*2.62+(R()-.5)*.035;z=Math.sin(a)*r+(R()-.5)*.035;c=R()<.6?PAL.y:PAL.o;s=2.2+R()*1.2;k=1}
+ else if(i<3130){const h=Math.pow(R(),1.35)*.9,a=TAU*R(),r=(1-h)*.93;x=Math.cos(a)*r;y=-1.22+h*2.55;z=Math.sin(a)*r;c=[PAL.r,PAL.o,PAL.y][i%3];s=8+R()*4;k=1}
+ else if(i<3700){const a=TAU*R(),r=.09*Math.sqrt(R());x=Math.cos(a)*r;y=-1.62+R()*.4;z=Math.sin(a)*r;c=[.5,.26,.1];s=2}
+ else if(i<5200){const a=TAU*R(),r=.25+1.25*Math.sqrt(R());x=Math.cos(a)*r;y=-1.63+(R()-.5)*.03;z=Math.sin(a)*r;c=[.55,.5,.6];s=1.5}
+ else{const h=1-Math.sqrt(R()),t=(h*9)%1,a=TAU*R(),r=((1-h)*.86+.1*(1-t))*(.72+.28*Math.sqrt(R()));x=Math.cos(a)*r;y=-1.25+h*2.65;z=Math.sin(a)*r;c=PAL.g[i%3];s=1.7+R()*1.5}
+ tree.set([x,y,z],i*3);word.set([x,y,z],i*3);col.set(c,i*3);meta.set([s,R(),k],i*3)}
+const VS=`attribute vec3 a,b,c,m;uniform float t,g,q,w,ang,asp,px,zoom;varying vec3 vc;varying float va;
+float e(float x){x=clamp(x,0.,1.);return x*x*x*(x*(x*6.-15.)+10.);}
+void main(){vec3 p=a;float r=m.y;
+ if(m.z>1.5){p.y=mod(a.y-t*(.12+r*.16)+2.3,4.6)-2.3;p.x+=sin(t*.6+r*40.)*.08;}
+ else{float s=e(g*1.7-(.35*(a.y+1.6)/3.2+.35*r));vec3 o=vec3(sin(r*91.)*2.4,cos(r*57.)*3.2,sin(r*33.)*2.2);float n=(1.-s)*5.;o.xz=mat2(cos(n),-sin(n),sin(n),cos(n))*o.xz;p=mix(o,a,s);}
+ float h=ang*(1.-q),cs=cos(h),sn=sin(h);vec3 f=vec3(p.x*cs-p.z*sn,p.y,p.x*sn+p.z*cs);
+ if(m.z<1.5){float k=e(q*1.5-.5*r),bu=sin(3.14159*k);vec3 d=normalize(vec3(sin(r*71.),cos(r*113.),sin(r*39.))+.001);f=mix(f,b,k)+d*bu*1.15;}
+ float D=4.6-f.z;vec2 v=f.xy*zoom/D;gl_Position=vec4(v.x/asp,v.y-.05,0.,1.);
+ float tw=m.z>.5&&m.z<1.5?.72+.42*sin(t*(2.+r*4.)+r*60.):.9;
+ vec3 gold=mix(vec3(1.,.5,.13),vec3(1.,.88,.55),r);vc=m.z>1.5?c:mix(c,gold,e(q*1.5-.5*r));va=tw*(m.z>1.5?.5:1.);
+ gl_PointSize=max(1.,mix(m.x,min(m.x,2.9),m.z>1.5?0.:q)*px*4.6/D);}`;
+const FS=`precision mediump float;varying vec3 vc;varying float va;void main(){float d=length(gl_PointCoord-.5)*2.;float g=exp(-d*d*5.)+.5*smoothstep(.45,.1,d);if(d>1.)discard;gl_FragColor=vec4(vc*va*g*1.25,1.);}`;
+if(!gl)$('hint').textContent='This browser cannot draw the tree. Please try another one.';
+const sh=(k,s)=>{const o=gl.createShader(k);gl.shaderSource(o,s);gl.compileShader(o);if(!gl.getShaderParameter(o,gl.COMPILE_STATUS))throw Error(gl.getShaderInfoLog(o));return o},P=gl.createProgram();
+gl.attachShader(P,sh(gl.VERTEX_SHADER,VS));gl.attachShader(P,sh(gl.FRAGMENT_SHADER,FS));gl.linkProgram(P);gl.useProgram(P);
+const B={};for(const[k,d]of Object.entries({a:tree,b:word,c:col,m:meta})){B[k]=gl.createBuffer();gl.bindBuffer(gl.ARRAY_BUFFER,B[k]);gl.bufferData(gl.ARRAY_BUFFER,d,gl.STATIC_DRAW);const l=gl.getAttribLocation(P,k);gl.enableVertexAttribArray(l);gl.vertexAttribPointer(l,3,gl.FLOAT,false,0,0)}
+const U=k=>gl.getUniformLocation(P,k),L={};['t','g','q','ang','asp','px','zoom'].forEach(k=>L[k]=U(k));gl.enable(gl.BLEND);gl.blendFunc(gl.ONE,gl.ONE);gl.clearColor(.027,.022,.04,1);
+let W,H,asp,zoom;function size(){const d=Math.min(devicePixelRatio||1,2);W=C.width=innerWidth*d;H=C.height=innerHeight*d;gl.viewport(0,0,W,H);asp=W/H;zoom=Math.min(2.2,asp*3.95);gl.uniform1f(L.asp,asp);gl.uniform1f(L.zoom,zoom);gl.uniform1f(L.px,H/960*1.18);if(name)spell(name)}
+let name='',from='';
+function spell(s){const k=document.createElement('canvas');k.width=1100;k.height=420;const x=k.getContext('2d');x.fillStyle='#fff';x.textAlign='center';x.textBaseline='middle';let f=300;do{x.font='800 '+f+'px Inter,"Segoe UI",Arial,sans-serif';f-=6}while(x.measureText(s).width>1050&&f>40);x.fillText(s,550,215);
+ const d=x.getImageData(0,0,1100,420).data,q=[];for(let y=0;y<420;y+=2)for(let i=0;i<1100;i+=2)if(d[(y*1100+i)*4+3]>120)q.push(i,y);if(!q.length)return false;
+ const w=Math.min(3.0,2*asp*4.6/zoom*.9)/1100;for(let i=0;i<N;i++){const j=2*Math.floor(R()*q.length/2);word.set([(q[j]-550+R()*2)*w,(210-q[j+1]+R()*2)*w+.12,(R()-.5)*.1],i*3)}
+ gl.bindBuffer(gl.ARRAY_BUFFER,B.b);gl.bufferData(gl.ARRAY_BUFFER,word,gl.STATIC_DRAW);return true}
+let t0=performance.now(),last=t0,g=0,q=0,goal=0,ang=.4,drag=0,vx=0;
+function frame(n){const dt=Math.min(.05,(n-last)/1000);last=n;g=Math.min(1,g+dt/3.2);q+=Math.sign(goal-q)*Math.min(Math.abs(goal-q),dt/1.7);ang+=dt*(.45+vx);vx*=.95;gl.uniform1f(L.t,(n-t0)/1000);gl.uniform1f(L.g,g);gl.uniform1f(L.q,q);gl.uniform1f(L.ang,ang);gl.clear(gl.COLOR_BUFFER_BIT);gl.drawArrays(gl.POINTS,0,T);requestAnimationFrame(frame)}
+const clean=s=>String(s||'').replace(/[^\p{L}\p{N} '&.\-]/gu,'').trim().slice(0,12);
+const say=(a,b)=>{$('t1').textContent=a;$('t2').textContent=b};
+const link=()=>location.href.split('#')[0]+'#to='+encodeURIComponent(name);
+function mode(m){$('f').hidden=m!=='make';$('share').hidden=m!=='share';$('got').hidden=m!=='got'}
+function flip(){if(!name||g<.75)return;goal=goal?0:1;$('hint').textContent=goal?'Tap again to bring the tree back':'Tap the tree'}
+function light(s){s=clean(s);if(!s){$('hint').textContent='Type a name first';$('n').focus();return}name=s;spell(s);say('Merry Christmas,',s);mode('share');g=Math.max(g,.76);goal=1;$('n').blur();$('hint').textContent='Tap the tree to switch. Then send the link.'}
+C.addEventListener('pointerdown',e=>{drag=e.clientX;C._m=0});C.addEventListener('pointermove',e=>{if(!e.buttons)return;C._m+=Math.abs(e.clientX-drag);vx-=(e.clientX-drag)*.012;drag=e.clientX});C.addEventListener('click',()=>{if((C._m||0)<8)flip()});
+$('f').addEventListener('submit',e=>{e.preventDefault();light($('n').value)});
+$('copy').onclick=async()=>{const u=link();try{if(navigator.share&&/Android|iPhone|iPad/.test(navigator.userAgent)){await navigator.share({title:'A Christmas tree for '+name,url:u});return}await navigator.clipboard.writeText(u);$('copy').textContent='Copied'}catch(e){if(e&&e.name==='AbortError')return;$('hint').textContent=u}setTimeout(()=>$('copy').textContent='Copy gift link',2000)};
+const fresh=()=>{history.replaceState(0,'',location.pathname);name='';goal=0;say('','');mode('make');$('n').value='';$('hint').textContent='Free. The name stays in the link, nothing is stored.'};
+$('again').onclick=$('mine').onclick=fresh;
+addEventListener('resize',size);size();
+function open_(){const h=new URLSearchParams(location.hash.slice(1)),to=clean(h.get('to'));if(to){name=to;spell(to);say('Someone made this for',to);mode('got');$('hint').textContent='Tap the tree'}else{mode('make');$('hint').textContent='Free. The name stays in the link, nothing is stored.'}}
+addEventListener('hashchange',()=>{goal=0;open_()});open_();requestAnimationFrame(frame);
+</script></body></html>
