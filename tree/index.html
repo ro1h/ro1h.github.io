@@ -58,7 +58,7 @@ function spell(s){const k=document.createElement('canvas');k.width=1100;k.height
  const w=Math.min(3.0,2*asp*4.6/zoom*.9)/1100;for(let i=0;i<N;i++){const j=2*Math.floor(R()*q.length/2);word.set([(q[j]-550+R()*2)*w,(210-q[j+1]+R()*2)*w+.12,(R()-.5)*.1],i*3)}
  gl.bindBuffer(gl.ARRAY_BUFFER,B.b);gl.bufferData(gl.ARRAY_BUFFER,word,gl.STATIC_DRAW);return true}
 let t0=performance.now(),last=t0,g=0,q=0,goal=0,ang=.4,drag=0,vx=0;
-function frame(n){const dt=Math.min(.05,(n-last)/1000);last=n;g=Math.min(1,g+dt/3.2);q+=Math.sign(goal-q)*Math.min(Math.abs(goal-q),dt/1.7);ang+=dt*(.45+vx);vx*=.95;gl.uniform1f(L.t,(n-t0)/1000);gl.uniform1f(L.g,g);gl.uniform1f(L.q,q);gl.uniform1f(L.ang,ang);gl.clear(gl.COLOR_BUFFER_BIT);gl.drawArrays(gl.POINTS,0,T);requestAnimationFrame(frame)}
+function frame(n){const dt=Math.min(.1,(n-last)/1000);last=n;g=Math.min(1,g+dt/3.2);q+=Math.sign(goal-q)*Math.min(Math.abs(goal-q),dt/1.7);ang+=dt*(.45+vx);vx*=.95;gl.uniform1f(L.t,(n-t0)/1000);gl.uniform1f(L.g,g);gl.uniform1f(L.q,q);gl.uniform1f(L.ang,ang);gl.clear(gl.COLOR_BUFFER_BIT);gl.drawArrays(gl.POINTS,0,T);requestAnimationFrame(frame)}
 const clean=s=>String(s||'').replace(/[^\p{L}\p{N} '&.\-]/gu,'').trim().slice(0,12);
 const say=(a,b)=>{$('t1').textContent=a;$('t2').textContent=b};
 const link=()=>location.href.split('#')[0]+'#to='+encodeURIComponent(name);
