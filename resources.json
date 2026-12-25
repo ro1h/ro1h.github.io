@@ -102,10 +102,28 @@
       "page": "tools/#syncthing"
     },
     {
+      "id": "f05_asvgrepo_com",
+      "group": "TOOLS",
+      "title": "SVGRepo",
+      "page": "tools/#svgrepo"
+    },
+    {
       "id": "f05_aslidebyside_com",
       "group": "TOOLS",
       "title": "SlideBySide",
       "page": "tools/#slidebyside"
+    },
+    {
+      "id": "f05_apetal_live",
+      "group": "TOOLS",
+      "title": "Petal",
+      "page": "tools/#petal"
+    },
+    {
+      "id": "f05_aparseable_com",
+      "group": "TOOLS",
+      "title": "Parseable",
+      "page": "tools/#parseable"
     },
     {
       "id": "f05_aorganicmaps_app",
@@ -144,6 +162,12 @@
       "page": "tools/#set-up-and-customize-live-captions"
     },
     {
+      "id": "f05_agmays_com",
+      "group": "TOOLS",
+      "title": "Making math automatic with M",
+      "page": "tools/#making-math-automatic-with-m"
+    },
+    {
       "id": "f05_adeathtothestockphoto_com",
       "group": "TOOLS",
       "title": "Death to Stock",
@@ -160,6 +184,12 @@
       "group": "TOOLS",
       "title": "Bitwarden",
       "page": "tools/#bitwarden"
+    },
+    {
+      "id": "f05_aazurespeed_com",
+      "group": "TOOLS",
+      "title": "Azure Speed Test",
+      "page": "tools/#azure-speed-test"
     },
     {
       "id": "f05_a123rf_com",

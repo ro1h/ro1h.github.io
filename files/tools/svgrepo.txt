@@ -1,0 +1,13 @@
+SVGRepo: quick guide
+
+What it does: It lets you search and edit icons online before downloading them as SVG or PNG files.
+
+Try these first:
+1. Edit: Change colors, adjust padding, and rotate icons without needing software.
+2. collections: Find icons that work together by exploring thousands of curated collections.
+3. Small file: SVGs stay optimized and lightweight using TinySVG compression.
+
+Open it here: https://www.svgrepo.com/
+Checked on 2026-12-24. Read the current terms before you upload anything private.
+
+Free from @rownarchive

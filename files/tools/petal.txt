@@ -1,0 +1,13 @@
+Petal: quick guide
+
+What it does: It turns your screen into a clear, responsive workspace for others to join instantly.
+
+Try these first:
+1. No black: Never experience a blank screen during sharing or control.
+2. visibility: See each user's cursor clearly on shared windows.
+3. Direct input: Type, click, and scroll directly in shared windows as if they're yours.
+
+Open it here: https://petal.live/
+Checked on 2026-12-24. Read the current terms before you upload anything private.
+
+Free from @rownarchive
