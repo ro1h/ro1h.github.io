@@ -330,12 +330,6 @@
       "page": "tools/#brave"
     },
     {
-      "id": "f05_a9router",
-      "group": "TOOLS",
-      "title": "9router",
-      "page": "tools/#9router"
-    },
-    {
       "id": "prompt_write-like-you",
       "group": "PROMPT",
       "title": "Prompt: Make AI Write Like You",
