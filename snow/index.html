@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>A snow globe you can shake</title><meta name="description" content="Put a name on it, send it, shake it. Free, no account."><meta name="theme-color" content="#0b0a14">
+<meta property="og:title" content="Someone sent you a snow globe"><meta property="og:description" content="Open it. Then shake it."><meta property="og:type" content="website">
+<style>*{box-sizing:border-box;margin:0}html,body{height:100%;background:#0b0a14;color:#fff6ea;font-family:Inter,"Segoe UI",system-ui,sans-serif;overflow:hidden;-webkit-tap-highlight-color:transparent;overscroll-behavior:none}
+canvas{position:fixed;inset:0;width:100%;height:100%;display:block;touch-action:none;cursor:grab}canvas:active{cursor:grabbing}
+#ui{position:fixed;left:0;right:0;bottom:max(26px,env(safe-area-inset-bottom));display:grid;gap:10px;justify-items:center;padding:0 20px}form,.row{display:flex;gap:8px;width:100%;max-width:420px}
+input{flex:1;min-width:0;height:54px;border-radius:16px;border:1px solid #ffffff2e;background:#17131bd9;color:#fff;font:500 18px Inter,"Segoe UI",sans-serif;padding:0 18px;outline:none}input:focus{border-color:#ff8a2a}input::placeholder{color:#b9aca5}
+button{height:54px;border-radius:16px;border:0;padding:0 20px;font:650 17px Inter,"Segoe UI",sans-serif;background:#ff7a1a;color:#1a0b02;cursor:pointer;white-space:nowrap}button.s{background:#ffffff1f;color:#fff6ea;flex:1}button:focus-visible{outline:3px solid #ffd08a;outline-offset:2px}
+#hint{font-size:16px;color:#e5d6ca;text-align:center;min-height:20px}[hidden]{display:none!important}</style></head><body>
+<canvas id="c" aria-label="A snow globe with a small lit village. Drag it to shake it."></canvas>
+<div id="ui"><div id="hint" aria-live="polite"></div><form id="f"><input id="n" maxlength="12" placeholder="Type a name" aria-label="Name" autocomplete="off" spellcheck="false"><button>Make it theirs</button></form>
+<div class="row" id="share" hidden><button id="copy" type="button">Copy gift link</button><button class="s" id="again" type="button">New name</button></div><div class="row" id="got" hidden><button class="s" id="mine" type="button">Make one for someone else</button></div></div>
+<script>
+const $=i=>document.getElementById(i),C=$('c'),x=C.getContext('2d'),TAU=Math.PI*2,R=(()=>{let a=77;return()=>{a=a+0x6D2B79F5|0;let t=Math.imul(a^a>>>15,1|a);t=t+Math.imul(t^t>>>7,61|t)^t;return((t^t>>>14)>>>0)/4294967296}})();
+let W,H,D,r,cx,cy,scene,name='',ox=0,oy=0,vx=0,vy=0,rot=0,tx=0,ty=0,down=false,px=0,py=0,shook=0;
+const F=Array.from({length:1500},()=>{const a=R()*TAU,q=Math.sqrt(R());return{x:Math.cos(a)*q*.9,y:.52+R()*.1,u:0,v:0,z:.4+R(),s:R()*TAU,rest:1}});
+const ground=X=>.5+.045*Math.sin(X*4.2+.6)+.03*Math.sin(X*9);
+function size(){D=Math.min(devicePixelRatio||1,2);W=C.width=innerWidth*D;H=C.height=innerHeight*D;r=Math.min(W*.41,H*.27);cx=W/2;cy=H*.4;draw()}
+const poly=(g,p,c)=>{g.fillStyle=c;g.beginPath();p.forEach((q,i)=>i?g.lineTo(q[0],q[1]):g.moveTo(q[0],q[1]));g.closePath();g.fill()};
+function draw(){const n=Math.ceil(r*2),k=scene=document.createElement('canvas');k.width=k.height=n;const g=k.getContext('2d');g.translate(n/2,n/2);g.scale(r,r);
+ let q=g.createLinearGradient(0,-1,0,.7);q.addColorStop(0,'#101b46');q.addColorStop(.55,'#3b3f86');q.addColorStop(.85,'#c9727a');q.addColorStop(1,'#f3b27a');g.fillStyle=q;g.fillRect(-1,-1,2,2);
+ for(let i=0;i<70;i++){g.globalAlpha=.3+R()*.7;g.fillStyle='#fff';g.beginPath();g.arc(R()*2-1,-R()*.95,.003+R()*.005,0,TAU);g.fill()}g.globalAlpha=1;
+ g.shadowColor='#ffe9b8';g.shadowBlur=r*.12;g.fillStyle='#fff3d2';g.beginPath();g.arc(.42,-.52,.11,0,TAU);g.fill();g.shadowBlur=0;
+ poly(g,[[-1,.45],[-.72,.02],[-.5,.22],[-.2,-.12],[.12,.22],[.42,-.03],[.75,.25],[1,.1],[1,1],[-1,1]],'#34356f');poly(g,[[-.2,-.12],[-.29,-.02],[-.22,.01],[-.17,-.03],[-.11,0]],'#e9e6ff');poly(g,[[.42,-.03],[.34,.04],[.42,.06],[.5,.04]],'#e9e6ff');
+ const tree=(X,Y,s,c)=>{poly(g,[[X-.012*s,Y],[X+.012*s,Y],[X+.012*s,Y-.08*s],[X-.012*s,Y-.08*s]],'#4a2d22');for(let i=0;i<4;i++){const w=(.15-.033*i)*s,y=Y-(.05+.085*i)*s;poly(g,[[X-w,y],[X+w,y],[X,y-.15*s]],c);poly(g,[[X-w*.45,y-.085*s],[X+w*.3,y-.095*s],[X,y-.15*s]],'#eef3ff')}};
+ for(const[X,s]of[[-.86,.9],[-.66,1.15],[-.5,.8],[.6,1.05],[.8,1.3],[.92,.8]])tree(X,.5,s,'#173f3c');
+ const house=(X,Y,w,h,c,rf)=>{g.fillStyle=c;g.fillRect(X-w/2,Y-h,w,h);poly(g,[[X-w/2-.03,Y-h],[X+w/2+.03,Y-h],[X,Y-h-rf]],'#f4f6ff');poly(g,[[X-w/2-.005,Y-h],[X+w/2+.005,Y-h],[X,Y-h-rf+.035]],'#7a2f2c');g.fillStyle='#f4f6ff';g.fillRect(X+w*.22,Y-h-rf*.95,.05,.02);g.fillStyle='#5d2422';g.fillRect(X+w*.22+.005,Y-h-rf*.95+.02,.04,rf*.6);
+  g.shadowColor='#ffb43c';g.shadowBlur=r*.09;g.fillStyle='#ffd56b';for(const d of[-.27,.27]){g.fillRect(X+d*w-.035,Y-h*.72,.07,.085)}g.fillRect(X-.03,Y-.13,.06,.13);g.shadowBlur=0;g.strokeStyle='#8a4a1a';g.lineWidth=.007;for(const d of[-.27,.27]){g.beginPath();g.moveTo(X+d*w,Y-h*.72);g.lineTo(X+d*w,Y-h*.72+.085);g.moveTo(X+d*w-.035,Y-h*.72+.042);g.lineTo(X+d*w+.035,Y-h*.72+.042);g.stroke()}};
+ house(-.3,.53,.34,.25,'#a8463a',.2);house(.3,.55,.4,.29,'#c9763f',.24);house(.0,.47,.24,.3,'#8b3a4a',.28);
+ tree(-.03,.66,1.5,'#1c5a43');g.shadowBlur=r*.04;for(let i=0;i<26;i++){const h=R(),c=['#ffd56b','#ff6a4a','#8fd0ff','#ff9a3c'][i%4];g.shadowColor=c;g.fillStyle=c;g.beginPath();g.arc(-.03+(R()*2-1)*.17*(1-h),.57-h*.44,.0095,0,TAU);g.fill()}g.shadowColor=g.fillStyle='#ffe38a';g.shadowBlur=r*.1;g.beginPath();for(let i=0;i<10;i++){const a=i/10*TAU-Math.PI/2,q=i%2?.018:.042;g.lineTo(-.03+Math.cos(a)*q,.045+Math.sin(a)*q)}g.fill();g.shadowBlur=0;
+ g.beginPath();g.moveTo(-1,1);for(let X=-1;X<=1.01;X+=.05)g.lineTo(X,ground(X)+.06);g.lineTo(1,1);g.closePath();q=g.createLinearGradient(0,.5,0,1);q.addColorStop(0,'#fdfdff');q.addColorStop(1,'#a9b6e6');g.fillStyle=q;g.fill()}
+let last=performance.now();
+function step(dt,t){tx*=down?1:Math.pow(.0006,dt);ty*=down?1:Math.pow(.0006,dt);const ax=(tx-ox)*190-vx*13,ay=(ty-oy)*190-vy*13;vx+=ax*dt;vy+=ay*dt;ox+=vx*dt;oy+=vy*dt;rot+=((ox*.5)-rot)*Math.min(1,dt*9);
+ const e=Math.hypot(ax,ay);shook=Math.max(shook*Math.pow(.42,dt),Math.min(1,e/26));
+ for(const f of F){if(f.rest){if(e>9&&R()<e*.006){f.rest=0;f.u=(R()-.5)*2.4;f.v=-R()*2.7*Math.min(1.2,e/22)}else continue}
+  f.u+=(-ax*.055+Math.sin(t*1.7+f.y*5+f.s)*(.35+2.2*shook)-f.u*1.5)*dt;f.v+=(-ay*.05+.34*f.z+Math.cos(t*2.1+f.x*6+f.s)*(.1+1.9*shook)-f.v*1.7)*dt;f.x+=f.u*dt;f.y+=f.v*dt;
+  const d=Math.hypot(f.x,f.y);if(d>.955){const nx=f.x/d,ny=f.y/d,k=f.u*nx+f.v*ny;f.x=nx*.955;f.y=ny*.955;if(k>0){f.u-=1.5*k*nx;f.v-=1.5*k*ny}}
+  const G=ground(f.x)+.05+.07*f.z*.6;if(f.y>G){f.y=G;if(shook<.25){f.rest=1;f.u=f.v=0}else f.v=-Math.abs(f.v)*.4}}}
+function frame(n){const dt=Math.min(.1,(n-last)/1000);last=n;const s=Math.ceil(dt/.017);for(let i=0;i<s;i++)step(dt/s,n/1000);
+ let g=x.createRadialGradient(W/2,cy,0,W/2,cy,H*.7);g.addColorStop(0,'#3a2147');g.addColorStop(.5,'#17112a');g.addColorStop(1,'#08070f');x.fillStyle=g;x.fillRect(0,0,W,H);
+ const X=cx+ox*r,Y=cy+oy*r;x.save();x.translate(X,Y);x.rotate(rot);
+ x.fillStyle='#0006';x.beginPath();x.ellipse(0,r*1.4,r*.95,r*.1,0,0,TAU);x.fill();
+ g=x.createLinearGradient(-r*.8,0,r*.8,0);g.addColorStop(0,'#3a1b10');g.addColorStop(.3,'#9a5630');g.addColorStop(.5,'#b9703f');g.addColorStop(.75,'#7c4124');g.addColorStop(1,'#2b130b');x.fillStyle=g;x.beginPath();x.moveTo(-r*.66,r*.74);x.lineTo(r*.66,r*.74);x.lineTo(r*.84,r*1.36);x.quadraticCurveTo(0,r*1.48,-r*.84,r*1.36);x.closePath();x.fill();x.fillStyle='#e8b05a';x.beginPath();x.ellipse(0,r*.79,r*.67,r*.07,0,0,TAU);x.fill();
+ x.save();x.beginPath();x.arc(0,0,r,0,TAU);x.clip();x.drawImage(scene,-r,-r,2*r,2*r);x.fillStyle='#fff';for(const f of F){const q=r*.0062*(.55+f.z*.75);x.globalAlpha=.55+.4*Math.min(1,f.z);x.beginPath();x.arc(f.x*r,f.y*r,q,0,TAU);x.fill()}x.globalAlpha=1;
+ g=x.createRadialGradient(-r*.25,-r*.3,r*.35,0,0,r);g.addColorStop(0,'#fff0');g.addColorStop(.78,'#fff0');g.addColorStop(.93,'#0a0a2a66');g.addColorStop(1,'#cfe0ff99');x.fillStyle=g;x.fillRect(-r,-r,2*r,2*r);x.restore();
+ x.strokeStyle='#ffffffb0';x.lineCap='round';x.lineWidth=r*.035;x.globalAlpha=.65;x.beginPath();x.arc(0,0,r*.87,Math.PI*1.08,Math.PI*1.36);x.stroke();x.lineWidth=r*.02;x.beginPath();x.arc(0,0,r*.87,Math.PI*.12,Math.PI*.2);x.stroke();x.globalAlpha=1;x.strokeStyle='#d5e2ff70';x.lineWidth=r*.012;x.beginPath();x.arc(0,0,r,0,TAU);x.stroke();
+ const T=name||'Merry Christmas';let z=r*.25;do{x.font='italic 400 '+z+'px Georgia,serif';z*=.95}while(x.measureText(T).width>r*1.24);x.textAlign='center';x.textBaseline='middle';x.fillStyle='#0008';x.fillText(T,0,r*1.135);x.fillStyle='#ffdf9e';x.fillText(T,0,r*1.12);x.restore();requestAnimationFrame(frame)}
+C.onpointerdown=e=>{down=true;px=e.clientX-tx*r/D;py=e.clientY-ty*r/D;try{C.setPointerCapture(e.pointerId)}catch(_){}};C.onpointermove=e=>{if(!down)return;const m=(W/2/r)*.55;tx=Math.max(-m,Math.min(m,(e.clientX-px)*D/r));ty=Math.max(-.5,Math.min(.5,(e.clientY-py)*D/r))};C.onpointerup=C.onpointercancel=()=>down=false;
+const clean=s=>String(s||'').replace(/[^\p{L}\p{N} '&.\-]/gu,'').trim().slice(0,12),link=()=>location.href.split('#')[0]+'#to='+encodeURIComponent(name);
+function mode(m){$('f').hidden=m!=='make';$('share').hidden=m!=='share';$('got').hidden=m!=='got'}
+const shake=()=>{let i=0;const k=setInterval(()=>{tx=i%2?-.34:.34;ty=i%2?.12:-.16;if(++i>5){clearInterval(k)}},130)};
+$('f').addEventListener('submit',e=>{e.preventDefault();const s=clean($('n').value);if(!s){$('hint').textContent='Type a name first';return}name=s;$('n').blur();mode('share');$('hint').textContent='Drag the globe to shake it. Then send the link.';shake()});
+$('copy').onclick=async()=>{const u=link();try{if(navigator.share&&/Android|iPhone|iPad/.test(navigator.userAgent)){await navigator.share({title:'A snow globe for '+name,url:u});return}await navigator.clipboard.writeText(u);$('copy').textContent='Copied'}catch(e){if(e&&e.name==='AbortError')return;$('hint').textContent=u}setTimeout(()=>$('copy').textContent='Copy gift link',2000)};
+$('again').onclick=$('mine').onclick=()=>{history.replaceState(0,'',location.pathname);name='';mode('make');$('n').value='';$('hint').textContent='Drag the globe to shake it'};
+function open_(){const to=clean(new URLSearchParams(location.hash.slice(1)).get('to'));name=to;mode(to?'got':'make');$('hint').textContent=to?'Someone made this for you. Drag it to shake it.':'Drag the globe to shake it'}
+addEventListener('hashchange',open_);addEventListener('resize',size);size();open_();setTimeout(shake,700);requestAnimationFrame(frame);
+</script></body></html>
