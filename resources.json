@@ -84,10 +84,22 @@
       "page": "tools/#uicolor-picker"
     },
     {
+      "id": "f05_amockuuups_studio",
+      "group": "TOOLS",
+      "title": "Mockuuups",
+      "page": "tools/#mockuuups"
+    },
+    {
       "id": "f05_ajpegcompressor_com",
       "group": "TOOLS",
       "title": "JPEG Compressor",
       "page": "tools/#jpeg-compressor"
+    },
+    {
+      "id": "f05_aiph7fad0d10",
+      "group": "TOOLS",
+      "title": "Set up Guided Access",
+      "page": "tools/#set-up-guided-access"
     },
     {
       "id": "f05_asyncthing_net",
@@ -178,6 +190,12 @@
       "group": "TOOLS",
       "title": "HyperFrames",
       "page": "tools/#hyperframes"
+    },
+    {
+      "id": "f05_afotor_com",
+      "group": "TOOLS",
+      "title": "Fotor",
+      "page": "tools/#fotor"
     },
     {
       "id": "f05_aezgif_com",

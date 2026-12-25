@@ -1,0 +1,12 @@
+Set up Guided Access: quick guide
+
+What it does: It locks your iPhone to one app and limits what you can do.
+
+Try these first:
+1. Set time: You can set a time limit for how long the session lasts.
+2. Disable screen: You can circle parts of the screen to make them unusable.
+
+Official steps: https://support.apple.com/guide/iphone/iph7fad0d10/ios
+Checked on 2026-12-25. Menus can differ per version.
+
+Free from @rownarchive
