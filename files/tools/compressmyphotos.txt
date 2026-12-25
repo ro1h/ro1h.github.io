@@ -1,0 +1,13 @@
+CompressMyPhotos: quick guide
+
+What it does: It compresses photos without moving them from your computer.
+
+Try these first:
+1. Choose file: Set a maximum size and let it adjust quality automatically.
+2. ZIP download: Download multiple compressed images as a single ZIP file.
+3. Lossless PNG: Compress PNG files without changing their quality or dimensions.
+
+Open it here: https://compressmyphotos.com/
+Checked on 2026-12-23. Read the current terms before you upload anything private.
+
+Free from @rownarchive

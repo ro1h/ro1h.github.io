@@ -102,6 +102,12 @@
       "page": "tools/#set-up-guided-access"
     },
     {
+      "id": "f05_atoolbrew_co",
+      "group": "TOOLS",
+      "title": "Toolbrew",
+      "page": "tools/#toolbrew"
+    },
+    {
       "id": "f05_asyncthing_net",
       "group": "TOOLS",
       "title": "Syncthing",
@@ -114,10 +120,22 @@
       "page": "tools/#svgrepo"
     },
     {
+      "id": "f05_aslidebyside_com",
+      "group": "TOOLS",
+      "title": "SlideBySide",
+      "page": "tools/#slidebyside"
+    },
+    {
       "id": "f05_aorganicmaps_app",
       "group": "TOOLS",
       "title": "Organic Maps",
       "page": "tools/#organic-maps"
+    },
+    {
+      "id": "f05_anavidrome_org",
+      "group": "TOOLS",
+      "title": "Navidrome",
+      "page": "tools/#navidrome"
     },
     {
       "id": "f05_amoonshine_ai",
@@ -132,10 +150,40 @@
       "page": "tools/#magic-eraser"
     },
     {
+      "id": "f05_ajitsi_org",
+      "group": "TOOLS",
+      "title": "Jitsi",
+      "page": "tools/#jitsi"
+    },
+    {
       "id": "f05_aiphe0990f7bb",
       "group": "TOOLS",
       "title": "Set up and customize Live Captions",
       "page": "tools/#set-up-and-customize-live-captions"
+    },
+    {
+      "id": "f05_agmays_com",
+      "group": "TOOLS",
+      "title": "Making math automatic with M",
+      "page": "tools/#making-math-automatic-with-m"
+    },
+    {
+      "id": "f05_abuildcores_com",
+      "group": "TOOLS",
+      "title": "3D PC Builder and Part Picke",
+      "page": "tools/#3d-pc-builder-and-part-picke"
+    },
+    {
+      "id": "f05_abitwarden_com",
+      "group": "TOOLS",
+      "title": "Bitwarden",
+      "page": "tools/#bitwarden"
+    },
+    {
+      "id": "f05_aabox_tools",
+      "group": "TOOLS",
+      "title": "Compress Image to a Target S",
+      "page": "tools/#compress-image-to-a-target-s"
     },
     {
       "id": "f05_awarpimage_com",
@@ -156,6 +204,18 @@
       "page": "tools/#unblurimage-ai"
     },
     {
+      "id": "f05_aphotoreducer_com",
+      "group": "TOOLS",
+      "title": "PhotoReducer",
+      "page": "tools/#photoreducer"
+    },
+    {
+      "id": "f05_aopenwhispr_com",
+      "group": "TOOLS",
+      "title": "OpenWhispr",
+      "page": "tools/#openwhispr"
+    },
+    {
       "id": "f05_aopensourcephotoeditor_com",
       "group": "TOOLS",
       "title": "Image Ready",
@@ -166,6 +226,18 @@
       "group": "TOOLS",
       "title": "OpenArt",
       "page": "tools/#openart"
+    },
+    {
+      "id": "f05_aonetoolbox_dev",
+      "group": "TOOLS",
+      "title": "OneToolBox",
+      "page": "tools/#onetoolbox"
+    },
+    {
+      "id": "f05_amytimecardcalculator_com",
+      "group": "TOOLS",
+      "title": "Time Card Calculator",
+      "page": "tools/#time-card-calculator"
     },
     {
       "id": "f05_ameowdisplay_app",
@@ -180,10 +252,22 @@
       "page": "tools/#jscreenfix"
     },
     {
+      "id": "f05_aimggen_ai",
+      "group": "TOOLS",
+      "title": "ImgGen.Ai",
+      "page": "tools/#imggen-ai"
+    },
+    {
       "id": "f05_aimagetoascii_art",
       "group": "TOOLS",
       "title": "Image to ASCII",
       "page": "tools/#image-to-ascii"
+    },
+    {
+      "id": "f05_ailoveimg_com",
+      "group": "TOOLS",
+      "title": "iLoveIMG",
+      "page": "tools/#iloveimg"
     },
     {
       "id": "f05_ahyperframes_heygen_com",
@@ -214,6 +298,18 @@
       "group": "TOOLS",
       "title": "Cryptee",
       "page": "tools/#cryptee"
+    },
+    {
+      "id": "f05_acompressmyphotos_com",
+      "group": "TOOLS",
+      "title": "CompressMyPhotos",
+      "page": "tools/#compressmyphotos"
+    },
+    {
+      "id": "f05_acompressjpeg_com",
+      "group": "TOOLS",
+      "title": "CompressJPEG",
+      "page": "tools/#compressjpeg"
     },
     {
       "id": "f05_abrave_com",
@@ -306,16 +402,52 @@
       "page": "tools/#voicebox"
     },
     {
+      "id": "f05_atriangula",
+      "group": "TOOLS",
+      "title": "triangula",
+      "page": "tools/#triangula"
+    },
+    {
+      "id": "f05_atext_grab",
+      "group": "TOOLS",
+      "title": "Text-Grab",
+      "page": "tools/#text-grab"
+    },
+    {
+      "id": "f05_asill",
+      "group": "TOOLS",
+      "title": "sill",
+      "page": "tools/#sill"
+    },
+    {
       "id": "f05_ascroll_craft",
       "group": "TOOLS",
       "title": "scroll-craft",
       "page": "tools/#scroll-craft"
     },
     {
+      "id": "f05_aread_aloud",
+      "group": "TOOLS",
+      "title": "read-aloud",
+      "page": "tools/#read-aloud"
+    },
+    {
       "id": "f05_ameetily",
       "group": "TOOLS",
       "title": "meetily",
       "page": "tools/#meetily"
+    },
+    {
+      "id": "f05_akensaku",
+      "group": "TOOLS",
+      "title": "kensaku",
+      "page": "tools/#kensaku"
+    },
+    {
+      "id": "f05_ajadeai",
+      "group": "TOOLS",
+      "title": "JadeAI",
+      "page": "tools/#jadeai"
     },
     {
       "id": "f05_agenoffice",

@@ -1,0 +1,13 @@
+PhotoReducer: quick guide
+
+What it does: It compresses and resizes images directly in your browser
+
+Try these first:
+1. No Uploads: Your photos stay on your device and are never sent online.
+2. Multiple: Convert between JPG, PNG, WebP, AVIF, HEIC, and GIF.
+3. Exact Size: Shrink images to a specific file size like 100 KB.
+
+Open it here: https://photoreducer.com/
+Checked on 2026-12-23. Read the current terms before you upload anything private.
+
+Free from @rownarchive

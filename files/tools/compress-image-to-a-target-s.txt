@@ -1,0 +1,13 @@
+Compress Image to a Target S: quick guide
+
+What it does: It compresses images to fit a specific file size limit without uploading them
+
+Try these first:
+1. No upload: Images are processed directly in your browser.
+2. Supports: Works with JPEG, PNG, WebP, AVIF, and other common image types.
+3. Keeps original: Maintains the original file format unless needed to change for size.
+
+Open it here: https://abox.tools/compress-image/
+Checked on 2026-12-24. Read the current terms before you upload anything private.
+
+Free from @rownarchive

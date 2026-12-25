@@ -1,0 +1,13 @@
+Time Card Calculator: quick guide
+
+What it does: It calculates your work hours, breaks, overtime, and pay automatically.
+
+Try these first:
+1. No sign-up: Your data stays in your browser and is never shared.
+2. PDF timesheet: Download a professional-looking timesheet as a PDF or CSV.
+3. Auto-save: Entries are saved automatically in your browser.
+
+Open it here: https://www.mytimecardcalculator.com/
+Checked on 2026-12-23. Read the current terms before you upload anything private.
+
+Free from @rownarchive
