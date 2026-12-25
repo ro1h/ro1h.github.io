@@ -78,12 +78,6 @@
   ],
   "library": [
     {
-      "id": "f05_awrite_it_down_com",
-      "group": "TOOLS",
-      "title": "Write It Down",
-      "page": "tools/#write-it-down"
-    },
-    {
       "id": "f05_aunicornicons_com",
       "group": "TOOLS",
       "title": "Unicorn Icons",
@@ -166,12 +160,6 @@
       "group": "TOOLS",
       "title": "Making math automatic with M",
       "page": "tools/#making-math-automatic-with-m"
-    },
-    {
-      "id": "f05_adeathtothestockphoto_com",
-      "group": "TOOLS",
-      "title": "Death to Stock",
-      "page": "tools/#death-to-stock"
     },
     {
       "id": "f05_abuildcores_com",
@@ -286,12 +274,6 @@
       "group": "TOOLS",
       "title": "iLoveIMG",
       "page": "tools/#iloveimg"
-    },
-    {
-      "id": "f05_aideogram_ai",
-      "group": "TOOLS",
-      "title": "Ideogram",
-      "page": "tools/#ideogram"
     },
     {
       "id": "f05_ahyperframes_heygen_com",
