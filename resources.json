@@ -78,22 +78,16 @@
   ],
   "library": [
     {
+      "id": "f05_auicolorpicker_com",
+      "group": "TOOLS",
+      "title": "UIColor Picker",
+      "page": "tools/#uicolor-picker"
+    },
+    {
       "id": "f05_ajpegcompressor_com",
       "group": "TOOLS",
       "title": "JPEG Compressor",
       "page": "tools/#jpeg-compressor"
-    },
-    {
-      "id": "f05_aunicornicons_com",
-      "group": "TOOLS",
-      "title": "Unicorn Icons",
-      "page": "tools/#unicorn-icons"
-    },
-    {
-      "id": "f05_atoolbrew_co",
-      "group": "TOOLS",
-      "title": "Toolbrew",
-      "page": "tools/#toolbrew"
     },
     {
       "id": "f05_asyncthing_net",
@@ -108,40 +102,10 @@
       "page": "tools/#svgrepo"
     },
     {
-      "id": "f05_aslidebyside_com",
-      "group": "TOOLS",
-      "title": "SlideBySide",
-      "page": "tools/#slidebyside"
-    },
-    {
-      "id": "f05_asigabrt_dev",
-      "group": "TOOLS",
-      "title": "Sigabrt.dev",
-      "page": "tools/#sigabrt-dev"
-    },
-    {
-      "id": "f05_apetal_live",
-      "group": "TOOLS",
-      "title": "Petal",
-      "page": "tools/#petal"
-    },
-    {
-      "id": "f05_aparseable_com",
-      "group": "TOOLS",
-      "title": "Parseable",
-      "page": "tools/#parseable"
-    },
-    {
       "id": "f05_aorganicmaps_app",
       "group": "TOOLS",
       "title": "Organic Maps",
       "page": "tools/#organic-maps"
-    },
-    {
-      "id": "f05_anavidrome_org",
-      "group": "TOOLS",
-      "title": "Navidrome",
-      "page": "tools/#navidrome"
     },
     {
       "id": "f05_amoonshine_ai",
@@ -156,46 +120,10 @@
       "page": "tools/#magic-eraser"
     },
     {
-      "id": "f05_ajitsi_org",
-      "group": "TOOLS",
-      "title": "Jitsi",
-      "page": "tools/#jitsi"
-    },
-    {
       "id": "f05_aiphe0990f7bb",
       "group": "TOOLS",
       "title": "Set up and customize Live Captions",
       "page": "tools/#set-up-and-customize-live-captions"
-    },
-    {
-      "id": "f05_agmays_com",
-      "group": "TOOLS",
-      "title": "Making math automatic with M",
-      "page": "tools/#making-math-automatic-with-m"
-    },
-    {
-      "id": "f05_abuildcores_com",
-      "group": "TOOLS",
-      "title": "3D PC Builder and Part Picke",
-      "page": "tools/#3d-pc-builder-and-part-picke"
-    },
-    {
-      "id": "f05_abitwarden_com",
-      "group": "TOOLS",
-      "title": "Bitwarden",
-      "page": "tools/#bitwarden"
-    },
-    {
-      "id": "f05_aazurespeed_com",
-      "group": "TOOLS",
-      "title": "Azure Speed Test",
-      "page": "tools/#azure-speed-test"
-    },
-    {
-      "id": "f05_aabox_tools",
-      "group": "TOOLS",
-      "title": "Compress Image to a Target S",
-      "page": "tools/#compress-image-to-a-target-s"
     },
     {
       "id": "f05_awarpimage_com",
@@ -216,24 +144,6 @@
       "page": "tools/#unblurimage-ai"
     },
     {
-      "id": "f05_atutti",
-      "group": "TOOLS",
-      "title": "tutti",
-      "page": "tools/#tutti"
-    },
-    {
-      "id": "f05_aphotoreducer_com",
-      "group": "TOOLS",
-      "title": "PhotoReducer",
-      "page": "tools/#photoreducer"
-    },
-    {
-      "id": "f05_aopenwhispr_com",
-      "group": "TOOLS",
-      "title": "OpenWhispr",
-      "page": "tools/#openwhispr"
-    },
-    {
       "id": "f05_aopensourcephotoeditor_com",
       "group": "TOOLS",
       "title": "Image Ready",
@@ -244,12 +154,6 @@
       "group": "TOOLS",
       "title": "OpenArt",
       "page": "tools/#openart"
-    },
-    {
-      "id": "f05_aonetoolbox_dev",
-      "group": "TOOLS",
-      "title": "OneToolBox",
-      "page": "tools/#onetoolbox"
     },
     {
       "id": "f05_ameowdisplay_app",
@@ -264,34 +168,16 @@
       "page": "tools/#jscreenfix"
     },
     {
-      "id": "f05_aimggen_ai",
-      "group": "TOOLS",
-      "title": "ImgGen.Ai",
-      "page": "tools/#imggen-ai"
-    },
-    {
       "id": "f05_aimagetoascii_art",
       "group": "TOOLS",
       "title": "Image to ASCII",
       "page": "tools/#image-to-ascii"
     },
     {
-      "id": "f05_ailoveimg_com",
-      "group": "TOOLS",
-      "title": "iLoveIMG",
-      "page": "tools/#iloveimg"
-    },
-    {
       "id": "f05_ahyperframes_heygen_com",
       "group": "TOOLS",
       "title": "HyperFrames",
       "page": "tools/#hyperframes"
-    },
-    {
-      "id": "f05_afotor_com",
-      "group": "TOOLS",
-      "title": "Fotor",
-      "page": "tools/#fotor"
     },
     {
       "id": "f05_aezgif_com",
@@ -306,28 +192,10 @@
       "page": "tools/#excel-to-markdown"
     },
     {
-      "id": "f05_adraftbit_com",
-      "group": "TOOLS",
-      "title": "Draftbit",
-      "page": "tools/#draftbit"
-    },
-    {
       "id": "f05_acrypt_ee",
       "group": "TOOLS",
       "title": "Cryptee",
       "page": "tools/#cryptee"
-    },
-    {
-      "id": "f05_acompressmyphotos_com",
-      "group": "TOOLS",
-      "title": "CompressMyPhotos",
-      "page": "tools/#compressmyphotos"
-    },
-    {
-      "id": "f05_acompressjpeg_com",
-      "group": "TOOLS",
-      "title": "CompressJPEG",
-      "page": "tools/#compressjpeg"
     },
     {
       "id": "f05_abrave_com",
@@ -420,82 +288,10 @@
       "page": "tools/#voicebox"
     },
     {
-      "id": "f05_atrip",
-      "group": "TOOLS",
-      "title": "trip",
-      "page": "tools/#trip"
-    },
-    {
-      "id": "f05_atriangula",
-      "group": "TOOLS",
-      "title": "triangula",
-      "page": "tools/#triangula"
-    },
-    {
-      "id": "f05_atext_grab",
-      "group": "TOOLS",
-      "title": "Text-Grab",
-      "page": "tools/#text-grab"
-    },
-    {
-      "id": "f05_aspritefusion_pixel_snapper",
-      "group": "TOOLS",
-      "title": "spritefusion-pixel-snapper",
-      "page": "tools/#spritefusion-pixel-snapper"
-    },
-    {
-      "id": "f05_asprite_gen",
-      "group": "TOOLS",
-      "title": "sprite-gen",
-      "page": "tools/#sprite-gen"
-    },
-    {
-      "id": "f05_aspoolman",
-      "group": "TOOLS",
-      "title": "Spoolman",
-      "page": "tools/#spoolman"
-    },
-    {
-      "id": "f05_asill",
-      "group": "TOOLS",
-      "title": "sill",
-      "page": "tools/#sill"
-    },
-    {
-      "id": "f05_asdnext",
-      "group": "TOOLS",
-      "title": "sdnext",
-      "page": "tools/#sdnext"
-    },
-    {
       "id": "f05_ascroll_craft",
       "group": "TOOLS",
       "title": "scroll-craft",
       "page": "tools/#scroll-craft"
-    },
-    {
-      "id": "f05_aread_aloud",
-      "group": "TOOLS",
-      "title": "read-aloud",
-      "page": "tools/#read-aloud"
-    },
-    {
-      "id": "f05_aparlor",
-      "group": "TOOLS",
-      "title": "parlor",
-      "page": "tools/#parlor"
-    },
-    {
-      "id": "f05_apapermorph",
-      "group": "VIDEO",
-      "title": "Papermorph",
-      "page": "video/#papermorph"
-    },
-    {
-      "id": "f05_amoss_tts_nano",
-      "group": "TOOLS",
-      "title": "MOSS-TTS-Nano",
-      "page": "tools/#moss-tts-nano"
     },
     {
       "id": "f05_ameetily",
@@ -504,64 +300,16 @@
       "page": "tools/#meetily"
     },
     {
-      "id": "f05_akensaku",
-      "group": "TOOLS",
-      "title": "kensaku",
-      "page": "tools/#kensaku"
-    },
-    {
-      "id": "f05_ajadeai",
-      "group": "TOOLS",
-      "title": "JadeAI",
-      "page": "tools/#jadeai"
-    },
-    {
-      "id": "f05_aimg2css",
-      "group": "TOOLS",
-      "title": "img2css",
-      "page": "tools/#img2css"
-    },
-    {
-      "id": "f05_agpa",
-      "group": "TOOLS",
-      "title": "GPA",
-      "page": "tools/#gpa"
-    },
-    {
       "id": "f05_agenoffice",
       "group": "TOOLS",
       "title": "genoffice",
       "page": "tools/#genoffice"
     },
     {
-      "id": "f05_afloorplan",
-      "group": "TOOLS",
-      "title": "floorplan",
-      "page": "tools/#floorplan"
-    },
-    {
-      "id": "f05_adesign_dna",
-      "group": "TOOLS",
-      "title": "design-dna",
-      "page": "tools/#design-dna"
-    },
-    {
       "id": "f05_acleanyourtv_app",
       "group": "TOOLS",
       "title": "cleanyourtv-app",
       "page": "tools/#cleanyourtv-app"
-    },
-    {
-      "id": "f05_acapso",
-      "group": "TOOLS",
-      "title": "Capso",
-      "page": "tools/#capso"
-    },
-    {
-      "id": "f05_aawesome_opus5_5_videos",
-      "group": "VIDEO",
-      "title": "awesome-opus5-5-videos",
-      "page": "video/#awesome-opus5-5-videos"
     },
     {
       "id": "f05_aauto_subs",

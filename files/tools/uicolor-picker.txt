@@ -1,0 +1,13 @@
+UIColor Picker: quick guide
+
+What it does: It lets you click any pixel in an image to get its color code instantly.
+
+Try these first:
+1. processing: Your image is processed in your browser, not on any server.
+2. Color formats: Copy color codes in HEX, RGB, HSL, CMYK, or HSV formats.
+3. Drag: You can drag and drop images directly into the tool for quick access.
+
+Open it here: https://uicolorpicker.com/
+Checked on 2026-12-25. Read the current terms before you upload anything private.
+
+Free from @rownarchive
