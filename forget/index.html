@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Leave it in 2026</title><meta name="description" content="Type what you want to leave behind. A black hole takes it. Free, nothing is stored."><meta name="theme-color" content="#030305">
+<meta property="og:title" content="Leave it in 2026"><meta property="og:description" content="Type it. Let the black hole take it."><meta property="og:type" content="website">
+<style>*{box-sizing:border-box;margin:0}html,body{height:100%;background:#030305;color:#fff6ea;font-family:Inter,"Segoe UI",system-ui,sans-serif;overflow:hidden;-webkit-tap-highlight-color:transparent}
+canvas{position:fixed;inset:0;width:100%;height:100%;display:block}#top{position:fixed;top:max(40px,env(safe-area-inset-top));left:0;right:0;text-align:center;font:italic 400 32px/1.15 Georgia,serif;padding:0 24px;pointer-events:none}
+#ui{position:fixed;left:0;right:0;bottom:max(26px,env(safe-area-inset-bottom));display:grid;gap:10px;justify-items:center;padding:0 20px}form,.row{display:flex;gap:8px;width:100%;max-width:420px}
+input{flex:1;min-width:0;height:54px;border-radius:16px;border:1px solid #ffffff2e;background:#121015d9;color:#fff;font:500 18px Inter,"Segoe UI",sans-serif;padding:0 18px;outline:none}input:focus{border-color:#ff8a2a}input::placeholder{color:#b9aca5}
+button{height:54px;border-radius:16px;border:0;padding:0 20px;font:650 17px Inter,"Segoe UI",sans-serif;background:#ff7a1a;color:#1a0b02;cursor:pointer;white-space:nowrap}button.s{background:#ffffff1f;color:#fff6ea;flex:1}button:focus-visible{outline:3px solid #ffd08a;outline-offset:2px}
+#hint{font-size:15px;color:#d9c9bd;text-align:center;min-height:20px}[hidden]{display:none!important}</style></head><body>
+<canvas id="c" aria-label="A black hole. The words you type break into light and fall into it."></canvas><div id="top">What are you leaving in 2026?</div>
+<div id="ui"><div id="hint" aria-live="polite">Nothing is stored. It never leaves your phone.</div><form id="f"><input id="n" maxlength="28" placeholder="Type it here" aria-label="What you want to leave behind" autocomplete="off" spellcheck="false"><button>Let it go</button></form>
+<div class="row" id="done" hidden><button id="again" type="button">Something else</button><button class="s" id="copy" type="button">Send to a friend</button></div></div>
+<script>
+const $=i=>document.getElementById(i),C=$('c'),gl=C.getContext('webgl',{alpha:false,antialias:false,preserveDrawingBuffer:true}),N=22000,R=(()=>{let a=9;return()=>{a=a+0x6D2B79F5|0;let t=Math.imul(a^a>>>15,1|a);t=t+Math.imul(t^t>>>7,61|t)^t;return((t^t>>>14)>>>0)/4294967296}})();
+if(!gl)$('hint').textContent='This browser cannot draw the black hole. Please try another one.';
+const sh=(k,s)=>{const o=gl.createShader(k);gl.shaderSource(o,s);gl.compileShader(o);if(!gl.getShaderParameter(o,gl.COMPILE_STATUS))throw Error(gl.getShaderInfoLog(o));return o},prog=(v,f)=>{const p=gl.createProgram();gl.attachShader(p,sh(gl.VERTEX_SHADER,v));gl.attachShader(p,sh(gl.FRAGMENT_SHADER,f));gl.linkProgram(p);return p};
+// zwart gat: lichtstralen buigen echt af (Schwarzschild-benadering), schijf in het vlak y=0
+const A=prog('attribute vec2 p;varying vec2 v;void main(){v=p;gl_Position=vec4(p,0.,1.);}',`precision highp float;varying vec2 v;uniform float t,asp,cy,k,feed;
+float h(vec2 p){p=fract(p*vec2(123.34,456.21));p+=dot(p,p+45.32);return fract(p.x*p.y);}
+float n(vec2 p){vec2 i=floor(p),f=fract(p);f=f*f*(3.-2.*f);return mix(mix(h(i),h(i+vec2(1,0)),f.x),mix(h(i+vec2(0,1)),h(i+vec2(1,1)),f.x),f.y);}
+vec3 stars(vec3 d){vec2 q=vec2(atan(d.z,d.x)*40.,asin(clamp(d.y,-1.,1.))*40.);vec2 i=floor(q);float r=h(i);vec2 c=fract(q)-.5-.35*vec2(h(i+3.)-.5,h(i+7.)-.5);return vec3(.85,.9,1.)*step(.9,r)*smoothstep(.09,.0,length(c))*(.35+.65*h(i+1.));}
+void main(){vec2 u=vec2(v.x*asp,v.y-cy)/k;float ca=.16+.02*sin(t*.23);vec3 ro=vec3(0.,13.*sin(ca),-13.*cos(ca)),f=normalize(-ro),r=normalize(cross(vec3(.13,1.,0.),f)),up=cross(f,r);vec3 rd=normalize(f*1.55+u.x*r+u.y*up),p=ro,d=rd;vec3 hh=cross(p,d);float h2=dot(hh,hh);vec3 col=vec3(0.);float a=1.;bool in_=false;
+for(int i=0;i<110;i++){float q=length(p);if(q<1.){in_=true;break;}if(q>17.&&dot(p,d)>0.)break;float s=clamp(q*.13,.05,1.1);vec3 o=p;d+=-1.5*h2*p/pow(q,5.)*s;p+=d*s;
+ if(o.y*p.y<0.){vec3 x=mix(o,p,o.y/(o.y-p.y));float R=length(x.xz);if(R>2.5&&R<7.6){float w=atan(x.z,x.x)+t*3.4/pow(R,1.2)*1.6;float b=n(vec2(R*4.2,w*3.))*.55+n(vec2(R*11.,w*2.+9.))*.45;b=mix(b,1.,.12)*smoothstep(2.5,2.95,R)*smoothstep(7.6,4.2,R);float dop=1.+.62*x.x/R;float T=pow(2.9/R,1.5);vec3 c=mix(vec3(1.,.27,.05),vec3(1.,.8,.52),clamp(T*1.15,0.,1.));col+=a*c*b*dop*dop*dop*(1.55+1.5*feed)*(.35+T);a*=1.-.72*clamp(b*1.4,0.,1.);}}}
+if(!in_)col+=a*stars(normalize(d));col=col/(1.+col*.62);gl_FragColor=vec4(pow(col,vec3(.88)),1.);}`);
+const B=prog(`attribute vec2 a;attribute float r;uniform float g,asp,cy,px,on,t;varying vec3 c;varying float al;
+void main(){float R0=length(a),A0=atan(a.y,a.x);float s=clamp((g-.18*r-.62*clamp((R0-.35)/1.6,0.,1.))/2.3,0.,1.);float e=s*s*(1.35-.35*s);float q=mix(R0,.13,e);float w=A0+2.3*(1./(q+.16)-1./(R0+.16))*step(.0001,s);vec2 p=vec2(cos(w),sin(w)*mix(1.,.42,smoothstep(.15,.8,s)))*q;p+=vec2(sin(r*91.+t),cos(r*57.+t*1.3))*.0025;p*=mix(1.,1.,s);
+ gl_Position=vec4(p.x/asp,p.y+cy,0.,1.);c=mix(vec3(1.,.96,.9),mix(vec3(1.,.62,.22),vec3(1.,.28,.06),s),smoothstep(0.,.45,s));al=on*(1.-smoothstep(.9,1.,s))*(.75+.25*sin(t*3.+r*50.));gl_PointSize=max(1.,px*mix(2.3,1.9,s)*(.7+.6*r));}`,
+`precision mediump float;varying vec3 c;varying float al;void main(){float d=length(gl_PointCoord-.5)*2.;if(d>1.)discard;gl_FragColor=vec4(c*al*exp(-d*d*2.2),1.);}`);
+const quad=gl.createBuffer();gl.bindBuffer(gl.ARRAY_BUFFER,quad);gl.bufferData(gl.ARRAY_BUFFER,new Float32Array([-1,-1,3,-1,-1,3]),gl.STATIC_DRAW);
+const pos=new Float32Array(N*2),rnd=new Float32Array(N).map(R),bp=gl.createBuffer(),br=gl.createBuffer();gl.bindBuffer(gl.ARRAY_BUFFER,br);gl.bufferData(gl.ARRAY_BUFFER,rnd,gl.STATIC_DRAW);
+const U=(p,o)=>{for(const k in o)gl.uniform1f(gl.getUniformLocation(p,k),o[k])};
+let W,H,asp,cy=.2,k,word='',on=0,g=0,go=false,feed=0;
+function size(){const d=Math.min(devicePixelRatio||1,1.5);W=C.width=innerWidth*d;H=C.height=innerHeight*d;asp=W/H;k=Math.min(1.35,asp*1.6);gl.viewport(0,0,W,H);if(word)spell(word)}
+function spell(s){const q=document.createElement('canvas');q.width=1000;q.height=420;const x=q.getContext('2d');x.fillStyle='#fff';x.textAlign='center';x.textBaseline='middle';const w=s.split(/\s+/);let best=null;
+ for(let L=1;L<=Math.min(3,w.length);L++){const ls=Array.from({length:L},()=>'');let i=0;const per=s.length/L;for(const z of w){if(ls[i]&&(ls[i]+' '+z).length>per+2&&i<L-1)i++;ls[i]=(ls[i]+' '+z).trim()}let f=230;do{x.font='800 '+f+'px Inter,"Segoe UI",Arial,sans-serif';f-=4}while((Math.max(...ls.map(z=>x.measureText(z).width))>960||f*1.08*L>400)&&f>30);if(!best||f>best.f)best={f,ls}}
+ x.font='800 '+best.f+'px Inter,"Segoe UI",Arial,sans-serif';best.ls.forEach((z,i)=>x.fillText(z,500,210+(i-(best.ls.length-1)/2)*best.f*1.05));const D=x.getImageData(0,0,1000,420).data,P=[];for(let y=0;y<420;y+=2)for(let i=0;i<1000;i+=2)if(D[(y*1000+i)*4+3]>120)P.push(i,y);if(!P.length)return;
+ const m=asp*2*.93/1000,Y=-.62;for(let i=0;i<N;i++){const j=2*Math.floor(R()*P.length/2);pos[i*2]=(P[j]-500+R()*2)*m;pos[i*2+1]=(210-P[j+1]+R()*2)*m+Y}gl.bindBuffer(gl.ARRAY_BUFFER,bp);gl.bufferData(gl.ARRAY_BUFFER,pos,gl.DYNAMIC_DRAW)}
+let last=performance.now(),t0=last;
+function frame(n){const dt=Math.min(.1,(n-last)/1000),t=(n-t0)/1000+40;last=n;on+=((word?1:0)-on)*Math.min(1,dt*7);if(go)g+=dt;feed+=((go&&g>1.1&&g<3.6?1:0)-feed)*Math.min(1,dt*2.4);
+ gl.disable(gl.BLEND);gl.useProgram(A);gl.bindBuffer(gl.ARRAY_BUFFER,quad);let l=gl.getAttribLocation(A,'p');gl.enableVertexAttribArray(l);gl.vertexAttribPointer(l,2,gl.FLOAT,false,0,0);U(A,{t,asp,cy,k,feed});gl.drawArrays(gl.TRIANGLES,0,3);gl.disableVertexAttribArray(l);
+ if(word&&on>.02&&g<4){gl.enable(gl.BLEND);gl.blendFunc(gl.ONE,gl.ONE);gl.useProgram(B);const a=gl.getAttribLocation(B,'a'),b=gl.getAttribLocation(B,'r');gl.bindBuffer(gl.ARRAY_BUFFER,bp);gl.enableVertexAttribArray(a);gl.vertexAttribPointer(a,2,gl.FLOAT,false,0,0);gl.bindBuffer(gl.ARRAY_BUFFER,br);gl.enableVertexAttribArray(b);gl.vertexAttribPointer(b,1,gl.FLOAT,false,0,0);U(B,{g,asp,cy,px:H/960,on,t});gl.drawArrays(gl.POINTS,0,N);gl.disableVertexAttribArray(a);gl.disableVertexAttribArray(b)}
+ if(go&&g>3.8){go=false;word='';$('n').value='';$('top').textContent='Gone.';$('done').hidden=false;$('hint').textContent=''}requestAnimationFrame(frame)}
+const clean=s=>String(s||'').replace(/\s+/g,' ').trim().slice(0,28);
+$('n').addEventListener('input',()=>{const s=clean($('n').value);if(go)return;g=0;word=s;if(s)spell(s)});
+$('f').addEventListener('submit',e=>{e.preventDefault();const s=clean($('n').value);if(!s){$('hint').textContent='Type something first';return}word=s;spell(s);on=1;g=0;go=true;$('n').blur();$('f').hidden=true;$('top').textContent='';$('hint').textContent=''});
+$('again').onclick=()=>{$('done').hidden=true;$('f').hidden=false;$('top').textContent='What are you leaving in 2026?';$('hint').textContent='Nothing is stored. It never leaves your phone.';g=0};
+$('copy').onclick=async()=>{const u=location.href.split('#')[0];try{if(navigator.share&&/Android|iPhone|iPad/.test(navigator.userAgent)){await navigator.share({title:'Leave it in 2026',url:u});return}await navigator.clipboard.writeText(u);$('copy').textContent='Link copied'}catch(e){if(e&&e.name==='AbortError')return;$('hint').textContent=u}setTimeout(()=>$('copy').textContent='Send to a friend',2000)};
+addEventListener('resize',size);size();requestAnimationFrame(frame);
+</script></body></html>
