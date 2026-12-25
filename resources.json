@@ -108,6 +108,12 @@
       "page": "tools/#slidebyside"
     },
     {
+      "id": "f05_asigabrt_dev",
+      "group": "TOOLS",
+      "title": "Sigabrt.dev",
+      "page": "tools/#sigabrt-dev"
+    },
+    {
       "id": "f05_apetal_live",
       "group": "TOOLS",
       "title": "Petal",
@@ -178,6 +184,12 @@
       "group": "TOOLS",
       "title": "Azure Speed Test",
       "page": "tools/#azure-speed-test"
+    },
+    {
+      "id": "f05_aabox_tools",
+      "group": "TOOLS",
+      "title": "Compress Image to a Target S",
+      "page": "tools/#compress-image-to-a-target-s"
     },
     {
       "id": "f05_awarpimage_com",
