@@ -90,6 +90,12 @@
       "page": "tools/#yacy"
     },
     {
+      "id": "f05_aprismlauncher_org",
+      "group": "TOOLS",
+      "title": "Prism Launcher",
+      "page": "tools/#prism-launcher"
+    },
+    {
       "id": "f05_aopenwebui_com",
       "group": "TOOLS",
       "title": "Open WebUI",

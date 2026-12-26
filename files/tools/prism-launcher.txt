@@ -1,0 +1,13 @@
+Prism Launcher: quick guide
+
+What it does: It lets you install and launch modpacks without manual setup or updates.
+
+Try these first:
+1. Mod support: It connects directly to Modrinth and CurseForge for mod management.
+2. instances: You can create and manage separate Minecraft setups easily.
+3. Custom themes: It allows you to customize the interface and use your own themes.
+
+Open it here: https://prismlauncher.org/
+Checked on 2026-12-26. Read the current terms before you upload anything private.
+
+Free from @rownarchive
