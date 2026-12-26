@@ -90,6 +90,12 @@
       "page": "tools/#yacy"
     },
     {
+      "id": "f05_atldrthis_com",
+      "group": "TOOLS",
+      "title": "TLDR This",
+      "page": "tools/#tldr-this"
+    },
+    {
       "id": "f05_aprismlauncher_org",
       "group": "TOOLS",
       "title": "Prism Launcher",
@@ -544,12 +550,6 @@
       "group": "TOOLS",
       "title": "Text-Grab",
       "page": "tools/#text-grab"
-    },
-    {
-      "id": "f05_asill",
-      "group": "TOOLS",
-      "title": "sill",
-      "page": "tools/#sill"
     },
     {
       "id": "f05_asdnext",
