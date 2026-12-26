@@ -552,6 +552,12 @@
       "page": "tools/#text-grab"
     },
     {
+      "id": "f05_asill",
+      "group": "TOOLS",
+      "title": "sill",
+      "page": "tools/#sill"
+    },
+    {
       "id": "f05_asdnext",
       "group": "TOOLS",
       "title": "sdnext",
