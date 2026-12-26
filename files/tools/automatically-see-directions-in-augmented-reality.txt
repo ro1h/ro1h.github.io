@@ -1,0 +1,12 @@
+Automatically see directions in augmented reality: quick guide
+
+What it does: It shows you walking directions with an option to avoid hills, stairs, or busy roads
+
+Try these first:
+1. Voice guidance: Maps speaks walking-specific directions as you walk along your route.
+2. Route options: Tap Options, make your choices below Avoid, then tap.
+
+Official steps: https://support.apple.com/guide/iphone/iph8eae299d1/ios
+Checked on 2026-12-26. Menus can differ per version.
+
+Free from @rownarchive

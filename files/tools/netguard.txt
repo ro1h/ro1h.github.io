@@ -1,0 +1,13 @@
+NetGuard: quick guide
+
+What it does: It blocks internet access per app without needing root
+
+Try these first:
+1. Block specific: You can stop apps from using Wi-Fi or mobile data.
+2. No tracking: It doesn't collect data or track your usage.
+3. Open source: The code is fully open and available for review.
+
+Open it here: https://netguard.me/
+Checked on 2026-12-26. Read the current terms before you upload anything private.
+
+Free from @rownarchive

@@ -96,6 +96,12 @@
       "page": "tools/#open-webui"
     },
     {
+      "id": "f05_anetguard_me",
+      "group": "TOOLS",
+      "title": "NetGuard",
+      "page": "tools/#netguard"
+    },
+    {
       "id": "f05_amoises_ai",
       "group": "TOOLS",
       "title": "Moises AI",
@@ -114,10 +120,22 @@
       "page": "tools/#announce-calls-and-notifications-for-specific-apps"
     },
     {
+      "id": "f05_aiph8eae299d1",
+      "group": "TOOLS",
+      "title": "Automatically see directions in augmented reality",
+      "page": "tools/#automatically-see-directions-in-augmented-reality"
+    },
+    {
       "id": "f05_aiph0c397b154",
       "group": "TOOLS",
       "title": "Lock the exposure and focus with the Camera Control",
       "page": "tools/#lock-the-exposure-and-focus-with-the-camera-control"
+    },
+    {
+      "id": "f05_ahome_assistant_io",
+      "group": "TOOLS",
+      "title": "Home Assistant",
+      "page": "tools/#home-assistant"
     },
     {
       "id": "f05_adele_to",

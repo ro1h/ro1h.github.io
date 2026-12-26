@@ -1,0 +1,13 @@
+Home Assistant: quick guide
+
+What it does: It lets you manage your smart home without sending data online
+
+Try these first:
+1. Local voice: Use voice commands on your phone or smartwatch.
+2. dashboards: Create dashboards with drag-and-drop and different cards.
+3. Automated tasks: Turn on lights when the sun sets or when arriving home.
+
+Open it here: https://www.home-assistant.io/
+Checked on 2026-12-26. Read the current terms before you upload anything private.
+
+Free from @rownarchive
