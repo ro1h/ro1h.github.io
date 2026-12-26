@@ -1,0 +1,12 @@
+Set up the Driving Focus: quick guide
+
+What it does: It silences text messages and limits notifications when you're driving
+
+Try these first:
+1. Auto reply: You can set up automatic replies for certain contacts.
+2. Call control: Incoming calls are allowed only with CarPlay or a hands-free accessory.
+
+Official steps: https://support.apple.com/guide/iphone/iphae754533b/ios
+Checked on 2026-12-25. Menus can differ per version.
+
+Free from @rownarchive

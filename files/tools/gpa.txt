@@ -1,0 +1,16 @@
+GPA: quick guide
+
+What it does: It handles speech recognition, text-to-speech, and voice conversion with one model
+
+Try these first:
+1. Tiny Model: A single model delivers near-SOTA performance on both TTS and ASR.
+2. Fast Tools: Run through ONNX CLI tools, FastAPI service, or browser UI.
+3. Voice Cloning: Clone voices from short reference audio with no prior training.
+
+Good for: audio apps (add speech features), smart devices (understand user voice)
+
+Get it free: https://github.com/AutoArk/GPA
+Website: https://autoark.github.io/GPA/
+License: Apache-2.0. Checked on 2026-12-22. Read the instructions before you install anything.
+
+Free from @rownarchive

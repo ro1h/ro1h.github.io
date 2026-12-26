@@ -96,6 +96,12 @@
       "page": "tools/#jpeg-compressor"
     },
     {
+      "id": "f05_aiphae754533b",
+      "group": "TOOLS",
+      "title": "Set up the Driving Focus",
+      "page": "tools/#set-up-the-driving-focus"
+    },
+    {
       "id": "f05_aiph7fad0d10",
       "group": "TOOLS",
       "title": "Set up Guided Access",
@@ -330,6 +336,12 @@
       "page": "tools/#compressjpeg"
     },
     {
+      "id": "f05_aburst_shopify_com",
+      "group": "TOOLS",
+      "title": "Burst",
+      "page": "tools/#burst"
+    },
+    {
       "id": "f05_abrave_com",
       "group": "TOOLS",
       "title": "Brave",
@@ -420,6 +432,12 @@
       "page": "tools/#voicebox"
     },
     {
+      "id": "f05_atrip",
+      "group": "TOOLS",
+      "title": "trip",
+      "page": "tools/#trip"
+    },
+    {
       "id": "f05_atriangula",
       "group": "TOOLS",
       "title": "triangula",
@@ -490,6 +508,12 @@
       "group": "TOOLS",
       "title": "JadeAI",
       "page": "tools/#jadeai"
+    },
+    {
+      "id": "f05_agpa",
+      "group": "TOOLS",
+      "title": "GPA",
+      "page": "tools/#gpa"
     },
     {
       "id": "f05_agenoffice",

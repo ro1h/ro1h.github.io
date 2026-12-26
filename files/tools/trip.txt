@@ -1,0 +1,16 @@
+trip: quick guide
+
+What it does: It turns your travel ideas into interactive maps with detailed itineraries.
+
+Try these first:
+1. Track POIs: Add and manage points of interest on an interactive map.
+2. Collaborate: Share and work on trip plans with travel companions.
+3. Self-hosted: Run the app on your own server using Docker.
+
+Good for: add places (mark locations easily), plan route (organize trip sequence), add stops (mark locations clearly)
+
+Get it free: https://github.com/itskovacs/trip
+Website: https://itskovacs-trip.netlify.app/
+License: MIT. Checked on 2026-12-22. Read the instructions before you install anything.
+
+Free from @rownarchive
