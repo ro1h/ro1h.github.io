@@ -102,6 +102,12 @@
       "page": "tools/#set-up-guided-access"
     },
     {
+      "id": "f05_acolorsinspo_com",
+      "group": "TOOLS",
+      "title": "Colorsinspo",
+      "page": "tools/#colorsinspo"
+    },
+    {
       "id": "f05_atoolbrew_co",
       "group": "TOOLS",
       "title": "Toolbrew",
@@ -124,6 +130,12 @@
       "group": "TOOLS",
       "title": "SlideBySide",
       "page": "tools/#slidebyside"
+    },
+    {
+      "id": "f05_apetal_live",
+      "group": "TOOLS",
+      "title": "Petal",
+      "page": "tools/#petal"
     },
     {
       "id": "f05_aorganicmaps_app",
@@ -294,6 +306,12 @@
       "page": "tools/#excel-to-markdown"
     },
     {
+      "id": "f05_adraftbit_com",
+      "group": "TOOLS",
+      "title": "Draftbit",
+      "page": "tools/#draftbit"
+    },
+    {
       "id": "f05_acrypt_ee",
       "group": "TOOLS",
       "title": "Cryptee",
@@ -420,6 +438,12 @@
       "page": "tools/#sill"
     },
     {
+      "id": "f05_asdnext",
+      "group": "TOOLS",
+      "title": "sdnext",
+      "page": "tools/#sdnext"
+    },
+    {
       "id": "f05_ascroll_craft",
       "group": "TOOLS",
       "title": "scroll-craft",
@@ -430,6 +454,24 @@
       "group": "TOOLS",
       "title": "read-aloud",
       "page": "tools/#read-aloud"
+    },
+    {
+      "id": "f05_aparlor",
+      "group": "TOOLS",
+      "title": "parlor",
+      "page": "tools/#parlor"
+    },
+    {
+      "id": "f05_apapermorph",
+      "group": "VIDEO",
+      "title": "Papermorph",
+      "page": "video/#papermorph"
+    },
+    {
+      "id": "f05_amoss_tts_nano",
+      "group": "TOOLS",
+      "title": "MOSS-TTS-Nano",
+      "page": "tools/#moss-tts-nano"
     },
     {
       "id": "f05_ameetily",
@@ -460,6 +502,12 @@
       "group": "TOOLS",
       "title": "cleanyourtv-app",
       "page": "tools/#cleanyourtv-app"
+    },
+    {
+      "id": "f05_acapso",
+      "group": "TOOLS",
+      "title": "Capso",
+      "page": "tools/#capso"
     },
     {
       "id": "f05_aauto_subs",

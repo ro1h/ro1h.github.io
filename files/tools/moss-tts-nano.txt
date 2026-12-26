@@ -1,0 +1,16 @@
+MOSS-TTS-Nano: quick guide
+
+What it does: It generates high-quality speech in real-time using a tiny model.
+
+Try these first:
+1. Clone voices: Copy someone's voice from a short audio sample and use it for speech.
+2. Low latency: Starts playing audio almost instantly with minimal delay.
+3. No PyTorch: Uses ONNX format so it runs without needing Python libraries.
+
+Good for: demo voice (for live presentations), local use (without internet), live demos (instant audio feedback)
+
+Get it free: https://github.com/OpenMOSS/MOSS-TTS-Nano
+Website: https://www.moss-ai.com/models/moss-tts-nano
+License: Apache-2.0. Checked on 2026-12-22. Read the instructions before you install anything.
+
+Free from @rownarchive

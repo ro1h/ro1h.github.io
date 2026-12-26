@@ -1,0 +1,13 @@
+Colorsinspo: quick guide
+
+What it does: It turns a photo into a color palette you can use in design.
+
+Try these first:
+1. Extract colors: Take colors from any image directly in your browser.
+2. Check contrast: Test if text and background colors are easy to read.
+3. Make gradients: Blend two colors into a gradient with smooth steps.
+
+Open it here: https://colorsinspo.com/
+Checked on 2026-12-25. Read the current terms before you upload anything private.
+
+Free from @rownarchive
