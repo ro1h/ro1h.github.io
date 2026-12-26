@@ -90,6 +90,18 @@
       "page": "tools/#moises-ai"
     },
     {
+      "id": "f05_amailbox_org",
+      "group": "TOOLS",
+      "title": "mailbox.org",
+      "page": "tools/#mailbox-org"
+    },
+    {
+      "id": "f05_aiph0c397b154",
+      "group": "TOOLS",
+      "title": "Lock the exposure and focus with the Camera Control",
+      "page": "tools/#lock-the-exposure-and-focus-with-the-camera-control"
+    },
+    {
       "id": "f05_auicolorpicker_com",
       "group": "TOOLS",
       "title": "UIColor Picker",

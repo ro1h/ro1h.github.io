@@ -1,0 +1,12 @@
+Lock the exposure and focus with the Camera Control: quick guide
+
+What it does: It lets you lock exposure and focus with a simple button press
+
+Try these first:
+1. Lock focus: Keep the focus fixed on your subject without touching the screen.
+2. Adjust exposure: Brighten or darken the scene with a quick swipe on the control.
+
+Official steps: https://support.apple.com/guide/iphone/iph0c397b154/ios
+Checked on 2026-12-26. Menus can differ per version.
+
+Free from @rownarchive
