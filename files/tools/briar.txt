@@ -1,0 +1,13 @@
+Briar: quick guide
+
+What it does: It sends encrypted messages between devices without needing the internet
+
+Try these first:
+1. No cloud: Messages stay on your device and not in the cloud.
+2. connections: Connects via Bluetooth, Wi-Fi or Tor with built-in privacy.
+3. Censorship-free: Bypasses centralized servers for uncensored messaging.
+
+Open it here: https://briarproject.org/
+Checked on 2026-12-26. Read the current terms before you upload anything private.
+
+Free from @rownarchive

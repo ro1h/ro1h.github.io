@@ -144,6 +144,12 @@
       "page": "tools/#deleto"
     },
     {
+      "id": "f05_abriarproject_org",
+      "group": "TOOLS",
+      "title": "Briar",
+      "page": "tools/#briar"
+    },
+    {
       "id": "f05_auicolorpicker_com",
       "group": "TOOLS",
       "title": "UIColor Picker",
