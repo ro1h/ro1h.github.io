@@ -84,6 +84,18 @@
       "page": "tools/#zulip"
     },
     {
+      "id": "f05_ayacy_net",
+      "group": "TOOLS",
+      "title": "YaCy",
+      "page": "tools/#yacy"
+    },
+    {
+      "id": "f05_aopenwebui_com",
+      "group": "TOOLS",
+      "title": "Open WebUI",
+      "page": "tools/#open-webui"
+    },
+    {
       "id": "f05_amoises_ai",
       "group": "TOOLS",
       "title": "Moises AI",
@@ -96,10 +108,22 @@
       "page": "tools/#mailbox-org"
     },
     {
+      "id": "f05_aiphaff1d606",
+      "group": "TOOLS",
+      "title": "Announce calls and notifications for specific apps",
+      "page": "tools/#announce-calls-and-notifications-for-specific-apps"
+    },
+    {
       "id": "f05_aiph0c397b154",
       "group": "TOOLS",
       "title": "Lock the exposure and focus with the Camera Control",
       "page": "tools/#lock-the-exposure-and-focus-with-the-camera-control"
+    },
+    {
+      "id": "f05_adele_to",
+      "group": "TOOLS",
+      "title": "Deleto",
+      "page": "tools/#deleto"
     },
     {
       "id": "f05_auicolorpicker_com",

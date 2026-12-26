@@ -1,0 +1,13 @@
+YaCy: quick guide
+
+What it does: It turns your own computer into a private search engine.
+
+Try these first:
+1. No central: No one company owns or controls the search index.
+2. Build portals: Create search portals for your team or company website.
+3. Shared index: Many users contribute to a shared index without storing data.
+
+Open it here: https://yacy.net/
+Checked on 2026-12-26. Read the current terms before you upload anything private.
+
+Free from @rownarchive

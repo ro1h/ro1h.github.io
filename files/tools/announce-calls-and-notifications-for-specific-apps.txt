@@ -1,0 +1,12 @@
+Announce calls and notifications for specific apps: quick guide
+
+What it does: It lets your phone read out notifications from certain apps when you're busy
+
+Try these first:
+1. Announce calls: Siri can read out calls and messages from apps like Messages.
+2. Customize: Choose how long Siri waits before responding to your voice.
+
+Official steps: https://support.apple.com/guide/iphone/iphaff1d606/ios
+Checked on 2026-12-26. Menus can differ per version.
+
+Free from @rownarchive

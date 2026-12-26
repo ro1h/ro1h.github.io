@@ -1,0 +1,13 @@
+Deleto: quick guide
+
+What it does: It lets you create a link that deletes the data after being viewed
+
+Try these first:
+1. Encrypts: Encrypts your data in the browser before sharing.
+2. No server: The service can't see or store your secret content.
+3. Self-destruct: Set a time limit for how long the link stays active.
+
+Open it here: https://dele.to
+Checked on 2026-12-26. Read the current terms before you upload anything private.
+
+Free from @rownarchive

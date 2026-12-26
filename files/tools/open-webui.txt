@@ -1,0 +1,13 @@
+Open WebUI: quick guide
+
+What it does: It lets you run AI models on your own computer or network.
+
+Try these first:
+1. Self-hosted: You control where and how the AI runs.
+2. Connect models: Works with models from local or cloud sources.
+3. Python support: Extend functionality using Python code.
+
+Open it here: https://openwebui.com
+Checked on 2026-12-26. Read the current terms before you upload anything private.
+
+Free from @rownarchive
