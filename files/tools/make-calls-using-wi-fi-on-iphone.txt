@@ -1,0 +1,12 @@
+Make calls using Wi-Fi on iPhone: quick guide
+
+What it does: It lets you use Wi-Fi to make and receive calls when cellular signal is weak
+
+Try these first:
+1. Emergency calls: Works with emergency calls if cellular service isn't available.
+2. Displays Wi-Fi: Shows 'Wi-Fi' next to your carrier name when active.
+
+Official steps: https://support.apple.com/guide/iphone/iph78f4697ca/ios
+Checked on 2026-12-25. Menus can differ per version.
+
+Free from @rownarchive

@@ -1,0 +1,13 @@
+Zulip: quick guide
+
+What it does: It helps teams stay organized with clear and focused discussions.
+
+Try these first:
+1. Async chat: Supports asynchronous communication without pressure.
+2. Unread messages: Shows unread messages in a centralized inbox view.
+3. Topic-based: Starts conversations with clear and brief topics.
+
+Open it here: https://zulip.com:443/
+Checked on 2026-12-26. Read the current terms before you upload anything private.
+
+Free from @rownarchive

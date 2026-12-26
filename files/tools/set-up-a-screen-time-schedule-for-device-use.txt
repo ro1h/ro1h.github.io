@@ -1,0 +1,12 @@
+Set up a Screen Time Schedule for device use: quick guide
+
+What it does: It lets you set daily limits for apps and websites on your iPhone
+
+Try these first:
+1. schedules: You can create different time windows for weekdays and weekends.
+2. App categories: Set limits for categories like Games, Social, or Entertainment.
+
+Official steps: https://support.apple.com/guide/iphone/iphb0c7313c9/ios
+Checked on 2026-12-25. Menus can differ per version.
+
+Free from @rownarchive

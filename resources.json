@@ -78,6 +78,18 @@
   ],
   "library": [
     {
+      "id": "f05_azulipchat_com",
+      "group": "TOOLS",
+      "title": "Zulip",
+      "page": "tools/#zulip"
+    },
+    {
+      "id": "f05_amoises_ai",
+      "group": "TOOLS",
+      "title": "Moises AI",
+      "page": "tools/#moises-ai"
+    },
+    {
       "id": "f05_auicolorpicker_com",
       "group": "TOOLS",
       "title": "UIColor Picker",
@@ -96,6 +108,12 @@
       "page": "tools/#jpeg-compressor"
     },
     {
+      "id": "f05_aiphb0c7313c9",
+      "group": "TOOLS",
+      "title": "Set up a Screen Time Schedule for device use",
+      "page": "tools/#set-up-a-screen-time-schedule-for-device-use"
+    },
+    {
       "id": "f05_aiphae754533b",
       "group": "TOOLS",
       "title": "Set up the Driving Focus",
@@ -108,10 +126,22 @@
       "page": "tools/#set-up-guided-access"
     },
     {
+      "id": "f05_aiph78f4697ca",
+      "group": "TOOLS",
+      "title": "Make calls using Wi-Fi on iPhone",
+      "page": "tools/#make-calls-using-wi-fi-on-iphone"
+    },
+    {
       "id": "f05_acolorsinspo_com",
       "group": "TOOLS",
       "title": "Colorsinspo",
       "page": "tools/#colorsinspo"
+    },
+    {
+      "id": "f05_ablaze_vercel_app",
+      "group": "TOOLS",
+      "title": "Blaze",
+      "page": "tools/#blaze"
     },
     {
       "id": "f05_atoolbrew_co",

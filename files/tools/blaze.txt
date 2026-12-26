@@ -1,0 +1,13 @@
+Blaze: quick guide
+
+What it does: It lets you share files across many devices at the same time
+
+Try these first:
+1. No account: You don't need to sign up or log in to use it.
+2. Works: It runs on any operating system through a browser.
+3. No extra: You don't need to install anything special.
+
+Open it here: https://blaze.vercel.app/
+Checked on 2026-12-25. Read the current terms before you upload anything private.
+
+Free from @rownarchive
