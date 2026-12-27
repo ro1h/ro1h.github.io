@@ -120,6 +120,12 @@
       "page": "tools/#moises-ai"
     },
     {
+      "id": "f05_amatrix_org",
+      "group": "TOOLS",
+      "title": "Matrix",
+      "page": "tools/#matrix"
+    },
+    {
       "id": "f05_amailbox_org",
       "group": "TOOLS",
       "title": "mailbox.org",

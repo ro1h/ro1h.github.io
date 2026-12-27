@@ -1,0 +1,12 @@
+Matrix: quick guide
+
+What it does: It lets you chat without a central company controlling your data
+
+Try these first:
+1. Build apps: Developers can make new tools that use Matrix as a base.
+2. Weekly updates: Read what's new in the Matrix world every week in a community summary.
+
+Open it here: https://matrix.org/
+Checked on 2026-12-26. Read the current terms before you upload anything private.
+
+Free from @rownarchive
