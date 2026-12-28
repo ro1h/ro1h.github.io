@@ -1,0 +1,12 @@
+AI Watermark Remover: quick guide
+
+What it does: It removes watermarks from photos and videos with a single click.
+
+Try these first:
+1. Auto detect: Automatically detects text watermarks using AI for fast removal.
+2. Manual brush: Use a brush to manually remove specific parts of the watermark.
+
+Open it here: https://aiwatermarkremover.io/
+Checked on 2026-12-28. Read the current terms before you upload anything private.
+
+Free from @rownarchive

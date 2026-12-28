@@ -1,0 +1,15 @@
+Calendr: quick guide
+
+What it does: It turns natural language into calendar events automatically
+
+Try these first:
+1. Recognizes: Understands phrases like 'next Friday' or 'in 3 days'.
+2. Highlights: Shows you which parts of your sentence are recognized.
+3. Multi-timezone: Displays events from different timezones in the menu bar.
+
+Good for: auto add (events from text), save time (without manual entry), reduce errors (in event details)
+
+Get it free: https://github.com/pakerwreah/Calendr
+License: MIT. Checked on 2026-12-28. Read the instructions before you install anything.
+
+Free from @rownarchive

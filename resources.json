@@ -84,10 +84,22 @@
       "page": "tools/#ply2d"
     },
     {
+      "id": "f05_acalendr",
+      "group": "TOOLS",
+      "title": "Calendr",
+      "page": "tools/#calendr"
+    },
+    {
       "id": "f05_aatomic_agent",
       "group": "TOOLS",
       "title": "Atomic Agent",
       "page": "tools/#atomic-agent"
+    },
+    {
+      "id": "f05_aaiwatermarkremover_io",
+      "group": "TOOLS",
+      "title": "AI Watermark Remover",
+      "page": "tools/#ai-watermark-remover"
     },
     {
       "id": "f05_amicrosprite_com",
