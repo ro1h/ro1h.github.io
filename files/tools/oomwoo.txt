@@ -1,0 +1,15 @@
+oomwoo: quick guide
+
+What it does: It lets you build your own robot vacuum from open-source parts
+
+Try these first:
+1. Map: Uses affordable LiDAR to create a map and navigate.
+2. Customizable: Apps on top of ROS2 let you change how it works.
+
+Good for: custom builds (assemble from parts), diy upgrades (add sensors easily), open software (modify firmware freely)
+
+Get it free: https://github.com/makerspet/oomwoo
+Website: https://oomwoo.com
+License: Apache-2.0. Checked on 2026-12-28. Read the instructions before you install anything.
+
+Free from @rownarchive

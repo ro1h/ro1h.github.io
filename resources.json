@@ -84,6 +84,18 @@
       "page": "tools/#ply2d"
     },
     {
+      "id": "f05_aoomwoo",
+      "group": "TOOLS",
+      "title": "oomwoo",
+      "page": "tools/#oomwoo"
+    },
+    {
+      "id": "f05_adeepdreamgenerator_com",
+      "group": "TOOLS",
+      "title": "Deep Dream Generator",
+      "page": "tools/#deep-dream-generator"
+    },
+    {
       "id": "f05_acalendr",
       "group": "TOOLS",
       "title": "Calendr",
