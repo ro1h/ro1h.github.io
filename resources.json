@@ -78,6 +78,24 @@
   ],
   "library": [
     {
+      "id": "f05_aply2d",
+      "group": "TOOLS",
+      "title": "ply2d",
+      "page": "tools/#ply2d"
+    },
+    {
+      "id": "f05_aatomic_agent",
+      "group": "TOOLS",
+      "title": "Atomic Agent",
+      "page": "tools/#atomic-agent"
+    },
+    {
+      "id": "f05_amicrosprite_com",
+      "group": "TOOLS",
+      "title": "Microsprite",
+      "page": "tools/#microsprite"
+    },
+    {
       "id": "f05_azulipchat_com",
       "group": "TOOLS",
       "title": "Zulip",

@@ -1,0 +1,12 @@
+Microsprite: quick guide
+
+What it does: It lets you draw and animate pixel art directly in your browser
+
+Try these first:
+1. Frame: Animate frame by frame with onion skin showing the previous frame.
+2. Export formats: Export as GIF, video, PNG or sprite sheet with JSON data.
+
+Open it here: https://microsprite.com/
+Checked on 2026-12-27. Read the current terms before you upload anything private.
+
+Free from @rownarchive

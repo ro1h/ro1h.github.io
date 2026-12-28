@@ -1,0 +1,15 @@
+Atomic Agent: quick guide
+
+What it does: It runs AI models directly on your computer using open-source software.
+
+Try these first:
+1. Uses small: Keeps long conversations going with low-resource models on your machine.
+2. Remembers: Recalls previous interactions across different sessions and tasks.
+
+Good for: local chat (without the cloud), offline edits (on text and files), private ai (on your machine)
+
+Get it free: https://github.com/AtomicBot-ai/atomic-agent
+Website: https://atomicagent.io
+License: MIT. Checked on 2026-12-28. Read the instructions before you install anything.
+
+Free from @rownarchive

@@ -1,0 +1,16 @@
+ply2d: quick guide
+
+What it does: It turns 3D models into 2.5D pixel-art with no GPU required
+
+Try these first:
+1. No WebGL: Works on the CPU without any GPU or shader setup.
+2. Model support: Imports .glb, .obj, .vox, .aseprite, and PNG slice strips.
+3. Adapters: Includes React, Godot 4, Phaser 3, and Unity adapters.
+
+Good for: retro games (with 3d models), low-end (rendering 3d models), browsers (support needed)
+
+Get it free: https://github.com/danielwh2/ply2d
+Website: https://sprite-stacking.dev
+License: MIT. Checked on 2026-12-28. Read the instructions before you install anything.
+
+Free from @rownarchive
